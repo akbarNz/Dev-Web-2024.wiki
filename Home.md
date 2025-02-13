@@ -6,7 +6,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 --- | ------------- | ---------- | -------------- 
 [DIERICKX Simon] | [Mister-DS] | [Lien US] | [Lien US] 
 [WERA Benjamin] | [benjosephec] | [Lien US] | [Lien US] 
-[VANDERMEULEN Yann] | [pseudo] | [Lien US] | [Lien US] 
+[VANDERMEULEN Yann] | [Yannvdm] | [Lien US] | [Lien US] 
 [GHEYSENS Théo] | [pseudo] | [Lien US] | [Lien US] 
 [NZEYIMANA Akbar] | [akbarNz] | [Lien US] | [Lien US]
 
