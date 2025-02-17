@@ -17,13 +17,13 @@
 
  
 ## 1.1 Présentation du client 
-
-[notamment son domaine d'activité, son entreprise, etc... ]
+Le client est un artiste/propriétaire de studio qui désir rendre la location de studio d'enregistrement beaucoup plus simple. 
+Son objectif est de permettre aux artistes de pouvoir trouver un studio et le louer dans n'importe quel ville et aux particuliers ayant un ou plusieurs studios de pouvoir les louer plus aisément en laissant la gestion des locations complètement au site web.
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
-
+Reunion hebdomadaire 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
 _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
