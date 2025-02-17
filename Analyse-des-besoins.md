@@ -31,7 +31,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|  16-02-25    |le projet dans sa globalité                       | très positif de la proposition                   |
 |              |                       |                    |
 |              |                       |                    |
 
@@ -42,14 +42,14 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+Le client a besoin de rendre plus simple la reservation de studio de musique. Pour l'instant le client utilise une page Facebook c'est qui n'est plus idéal pour les scheduling des sessions de studios par les artistes la gestion des modifications, annulations et paiement est difficile.  
 
 ## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+[maquette du site web](https://www.figma.com/proto/eDBNE8waYiVBlY7ilOUPPNns/ZikFreak-Mockup?node-id=12-7&t=Ft2Vl9UY1k4sAmeB-1)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Notre mission est developer un site web permettant aux propriétaires de studios de mettre en location leurs studios et de d'automatiser la gestion de location par le site web et aux artistes de pouvoir louer les studios plus aisément peut importe où ils se trouvent.
 
 ## 2.5. Contraintes 
 
