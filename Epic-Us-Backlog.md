@@ -11,11 +11,11 @@
 
 _[La descriptions des différents types d'utilisateurs de l'application, par exemple :
 ]_
-* Administrateur : [Explication du métier]
+* Administrateur : Il est responsable de la gestion du site web. Il gère les studios présent sur le site ainsi que les propriétaires et les artistes. Il peut voir tout les statistiques concernant un studio dans sa zone géographique.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client connecté propriétaire de studio : Ils mettent leurs studios en location sur le site web. il doit pouvoir voir sur sa page une liste de(s) studio(s) qu'il met en location, les booking d'un studio à n'importe quel date ainsi que le chiffre d'affaire. Ils ont accès à la page myStudios pour voir les statistiques de leur(s) studio(s), ils ont aussi accès au addStudio pour ajouter un studio.
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Client connecté artiste : Ils louent des studios pour des sessions d'enregistrement. Ils doivent voir sur leur page personnel quel studio ils ont loués et à quel date. Ils ont accès aux pages rentStudio pour louer un studio, artist page personnel de l'artiste.
 
 # 2. EPICs
 
