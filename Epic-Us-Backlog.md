@@ -21,11 +21,8 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
-9 - En tant qu'administrateur je veux pouvoir gérer l'acceptation ou non des studios sur le site web (vérifier qu'ils remplissent des critères garantissant une bonne qualité d'enregistrement) et gérer les studios, les artistes et les propriétaires (suppressions,...)
 
-10 - En tant qu'admin je veux pouvoir voir les statistiques liées aux reservations des studios
 
-[maquette des EPICs 9 et 10 par Akbar Nzeyimana](https://www.figma.com/proto/eDBNE8waYiVBlY7ilOUPPNns/ZikFreak-Mockup?node-id=4-3&t=8DsAyFwHE0g85eF3-1&scaling=contain&content-scaling=fixed)
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
