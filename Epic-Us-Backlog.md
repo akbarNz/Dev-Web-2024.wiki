@@ -21,6 +21,44 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
+# EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée
+
+**Description :**  
+Inscription sécurisée (vérification email/SMS, authentification à deux facteurs) avec création de profils dédiés pour artistes et propriétaires. Inclus un formulaire complet pour l’ajout et la gestion de studios.
+
+**Fonctionnalités :**
+- Inscription sécurisée avec vérification (email/SMS) et authentification à deux facteurs.
+- Création de profils dédiés aux deux types d’utilisateurs avec des champs spécifiques.
+- Pour les propriétaires : possibilité d’ajouter plusieurs studios via un formulaire complet (description, photos, équipements, disponibilités, tarifs, etc.).
+- Pour les artistes : interface simplifiée pour rechercher, réserver et gérer leurs sessions.
+
+---
+
+# EPIC 2 : Recherche et réservation de studios avec filtres avancés et gestion dynamique des réservations
+
+**Description :**  
+Carte interactive et géolocalisation, filtres détaillés (prix, équipements, disponibilités, etc.), système de réservation intuitif avec confirmation immédiate, options de modification/annulation dans un délai défini, et gestion des studios favoris.
+
+**Fonctionnalités :**
+- Carte interactive avec géolocalisation et filtrage par critères (prix, équipements, disponibilités, etc.).
+- Système de réservation intuitif avec confirmation immédiate et options de modification/annulation dans un délai préétabli.
+- Fonction “Favoris” pour sauvegarder les studios préférés.
+- Notifications et rappels automatiques pour toutes les étapes de la réservation.
+
+---
+
+# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations
+
+**Description :**  
+Personnalisation avancée du profil artiste (photo, bio, préférences), historique détaillé des réservations avec filtres, gestion et réponse aux avis, et intégration d’un système de messagerie interne.
+
+**Fonctionnalités :**
+- Modification et suppression du profil avec options de personnalisation (photo, bio, préférences).
+- Historique détaillé des réservations avec filtres par date, statut et possibilité de réévaluer ou reprogrammer des sessions.
+- Consultation et réponse aux avis, avec affichage clair des échanges et feedbacks.
+- Intégration d’un système de messagerie pour faciliter la communication avec les propriétaires et le support.
+
+---
 
 
 # 3. User Stories
