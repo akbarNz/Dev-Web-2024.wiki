@@ -46,6 +46,20 @@ Carte interactive et géolocalisation, filtres détaillés (prix, équipements, 
 - Notifications et rappels automatiques pour toutes les étapes de la réservation.
 
 ---
+
+# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations
+
+**Description :**  
+Personnalisation avancée du profil artiste (photo, bio, préférences), historique détaillé des réservations avec filtres, gestion et réponse aux avis, et intégration d’un système de messagerie interne.
+
+**Fonctionnalités :**
+- Modification et suppression du profil avec options de personnalisation (photo, bio, préférences).
+- Historique détaillé des réservations avec filtres par date, statut et possibilité de réévaluer ou reprogrammer des sessions.
+- Consultation et réponse aux avis, avec affichage clair des échanges et feedbacks.
+- Intégration d’un système de messagerie pour faciliter la communication avec les propriétaires et le support.
+
+---
+
 # EPIC 4 : Gestion du profil propriétaire avec tableaux de bord avancés et outils de communication
 
 **Description :**  
@@ -216,6 +230,66 @@ Fournir également avant d'implémenter :
   *Alors* un message d'erreur m'informe que l'action n'a pas pu être réalisée et le studio n'est pas sauvegardé.
 
 ---
+
+## **EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations**
+
+### **User Story 3.1 : Modification du profil artiste**  
+**En tant qu'artiste**, **je veux pouvoir modifier mon profil (photo, biographie, préférences musicales)**, afin de tenir mes informations personnelles à jour.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je mets à jour mon profil avec des informations valides (format de photo correct, bio renseignée)  
+  *Lorsque* je sauvegarde les modifications  
+  *Alors* mon profil est mis à jour et les changements sont affichés immédiatement.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je saisis un format de photo non supporté ou laisse un champ obligatoire vide  
+  *Lorsque* je tente de sauvegarder mon profil  
+  *Alors* un message d'erreur s'affiche et les modifications ne sont pas enregistrées.
+
+---
+
+### **User Story 3.2 : Consultation de l'historique des réservations**  
+**En tant qu'artiste**, **je veux consulter un historique détaillé de mes réservations (filtrable par date et statut)**, afin de suivre mes sessions passées et à venir.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que j'accède à la section "Historique" de mon profil  
+  *Lorsque* je sélectionne une période ou un statut (terminé, à venir, annulé)  
+  *Alors* la liste des réservations correspondantes est affichée correctement.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que le système rencontre un problème de chargement ou que le filtrage échoue  
+  *Lorsque* j'essaie d'accéder à mon historique  
+  *Alors* un message d'erreur est affiché et l'historique n'est pas disponible.
+
+---
+
+### **User Story 3.3 : Publication et consultation d'avis sur un studio**  
+**En tant qu'artiste**, **je veux pouvoir laisser un avis sur un studio et consulter les réponses des propriétaires**, afin de partager mon expérience et d'obtenir des retours.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que j'ai terminé une session dans un studio  
+  *Lorsque* je rédige et poste mon avis  
+  *Alors* mon avis est publié et visible sur la page du studio, avec la possibilité pour le propriétaire d’y répondre.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je tente de publier un avis vide ou avec des caractères non autorisés  
+  *Lorsque* je clique sur "Envoyer"  
+  *Alors* un message d'erreur m'indique que l'avis n'est pas valide et il n'est pas publié.
+
+---
+
+### **User Story 3.4 : Utilisation de la messagerie interne**  
+**En tant qu'artiste**, **je veux pouvoir envoyer et recevoir des messages via la messagerie intégrée**, afin de communiquer facilement avec les propriétaires ou le support.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je rédige un message dans la messagerie interne  
+  *Lorsque* je clique sur "Envoyer"  
+  *Alors* le message est envoyé, sauvegardé dans l'historique et le destinataire le reçoit instantanément.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je tente d'envoyer un message vide ou en cas de défaillance réseau  
+  *Lorsque* j'appuie sur "Envoyer"  
+  *Alors* un message d'erreur s'affiche et le message n'est pas transmis.
 
 ---
 
