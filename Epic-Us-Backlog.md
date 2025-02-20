@@ -21,7 +21,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
-# EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée
+# EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée (par Akbar Nzeyimana)
 
 **Description :**  
 Inscription sécurisée (vérification email/SMS, authentification à deux facteurs) avec création de profils dédiés pour artistes et propriétaires. Inclus un formulaire complet pour l’ajout et la gestion de studios.
@@ -34,7 +34,7 @@ Inscription sécurisée (vérification email/SMS, authentification à deux facte
 
 ---
 
-# EPIC 2 : Recherche et réservation de studios avec filtres avancés et gestion dynamique des réservations
+# EPIC 2 : Recherche et réservation de studios avec filtres avancés et gestion dynamique des réservations (par Akbar Nzeyimana)
 
 **Description :**  
 Carte interactive et géolocalisation, filtres détaillés (prix, équipements, disponibilités, etc.), système de réservation intuitif avec confirmation immédiate, options de modification/annulation dans un délai défini, et gestion des studios favoris.
