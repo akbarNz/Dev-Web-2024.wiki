@@ -47,7 +47,7 @@ Carte interactive et géolocalisation, filtres détaillés (prix, équipements, 
 
 ---
 
-# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations
+# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations (par Yann Vandermeulen)
 
 **Description :**  
 Personnalisation avancée du profil artiste (photo, bio, préférences), historique détaillé des réservations avec filtres, gestion et réponse aux avis, et intégration d’un système de messagerie interne.
@@ -233,7 +233,7 @@ Fournir également avant d'implémenter :
 
 ## **EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations**
 
-### **User Story 3.1 : Modification du profil artiste**  
+### **User Story 3.1 : Modification du profil artiste**  (par Yann Vandermeulen)
 **En tant qu'artiste**, **je veux pouvoir modifier mon profil (photo, biographie, préférences musicales)**, afin de tenir mes informations personnelles à jour.
 
 - **Scénario 1 (Succès)** :  
@@ -248,7 +248,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 3.2 : Consultation de l'historique des réservations**  
+### **User Story 3.2 : Consultation de l'historique des réservations**  (par Yann Vandermeulen)
 **En tant qu'artiste**, **je veux consulter un historique détaillé de mes réservations (filtrable par date et statut)**, afin de suivre mes sessions passées et à venir.
 
 - **Scénario 1 (Succès)** :  
@@ -263,7 +263,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 3.3 : Publication et consultation d'avis sur un studio**  
+### **User Story 3.3 : Publication et consultation d'avis sur un studio**  (par Yann Vandermeulen)
 **En tant qu'artiste**, **je veux pouvoir laisser un avis sur un studio et consulter les réponses des propriétaires**, afin de partager mon expérience et d'obtenir des retours.
 
 - **Scénario 1 (Succès)** :  
@@ -278,7 +278,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 3.4 : Utilisation de la messagerie interne**  
+### **User Story 3.4 : Utilisation de la messagerie interne**  (par Yann Vandermeulen)
 **En tant qu'artiste**, **je veux pouvoir envoyer et recevoir des messages via la messagerie intégrée**, afin de communiquer facilement avec les propriétaires ou le support.
 
 - **Scénario 1 (Succès)** :  
