@@ -203,3 +203,42 @@ Fournir également avant d'implémenter :
   *Alors* un message d'erreur m'informe que l'action n'a pas pu être réalisée et le studio n'est pas sauvegardé.
 
 ---
+
+---
+
+Voici un tableau récapitulatif des User Stories (US) classées par priorité, de la plus haute (000) à la moins haute (031) :
+
+| Numéro de l'EPIC | Numéro de la US | Titre de la US                                                                              | Priorité |
+|------------------|-----------------|---------------------------------------------------------------------------------------------|----------|
+| EPIC 1           | US 1.1        | Inscription classique avec sélection de rôle                                               | 000      |
+| EPIC 1           | US 1.2        | Vérification par email/SMS                                                                  | 001      |
+| EPIC 1           | US 1.3        | Authentification à deux facteurs lors de la connexion                                       | 002      |
+| EPIC 1           | US 1.4        | Inscription via réseaux sociaux                                                             | 003      |
+| EPIC 2           | US 2.1        | Recherche de studios par localisation sur carte interactive                                 | 004      |
+| EPIC 2           | US 2.2        | Filtrage avancé des studios                                                                   | 005      |
+| EPIC 2           | US 2.3        | Réservation d'un studio                                                                       | 006      |
+| EPIC 2           | US 2.4        | Modification de réservation dans un délai défini                                              | 007      |
+| EPIC 2           | US 2.5        | Sauvegarde de studios en favoris                                                              | 008      |
+| EPIC 6           | US 6.1        | Paiement sécurisé pour réservation                                                            | 009      |
+| EPIC 6           | US 6.2        | Calcul automatique des commissions                                                          | 010      |
+| EPIC 6           | US 6.3        | Consultation de l'historique des transactions                                                 | 011      |
+| EPIC 3           | US 3.1        | Modification du profil artiste                                                                | 012      |
+| EPIC 3           | US 3.2        | Consultation de l'historique des réservations                                                 | 013      |
+| EPIC 3           | US 3.3        | Publication et consultation d'avis sur un studio                                              | 014      |
+| EPIC 3           | US 3.4        | Utilisation de la messagerie interne                                                          | 015      |
+| EPIC 4           | US 4.1        | Modification des informations du studio                                                       | 016      |
+| EPIC 4           | US 4.2        | Consultation du tableau de bord analytique                                                    | 017      |
+| EPIC 4           | US 4.3        | Consultation de l'historique des réservations du studio                                         | 018      |
+| EPIC 4           | US 4.4        | Répondre aux avis des artistes                                                                | 019      |
+| EPIC 4           | US 4.5        | Communication via messagerie interne pour le propriétaire                                     | 020      |
+| EPIC 8           | US 8.1        | Envoi de messages via la messagerie instantanée                                               | 021      |
+| EPIC 8           | US 8.2        | Consultation de l'historique des conversations                                                 | 022      |
+| EPIC 8           | US 8.3        | Création d'un ticket de support                                                               | 023      |
+| EPIC 8           | US 8.4        | Interaction avec le chatbot/FAQ                                                               | 024      |
+| EPIC 7           | US 7.1        | Réception de notifications en temps réel pour les actions importantes                         | 025      |
+| EPIC 7           | US 7.2        | Configuration des préférences de notifications                                                | 026      |
+| EPIC 7           | US 7.3        | Alertes administratives pour incidents critiques                                              | 027      |
+| EPIC 5           | US 5.1        | Accès au tableau de bord centralisé de l'administration                                        | 028      |
+| EPIC 5           | US 5.2        | Validation ou rejet des inscriptions de studios                                               | 029      |
+| EPIC 5           | US 5.3        | Gestion des demandes de suppression/modification des studios                                  | 030      |
+| EPIC 5           | US 5.4        | Outils de modération des contenus                                                              | 031      |
