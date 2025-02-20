@@ -318,6 +318,115 @@ Fournir également avant d'implémenter :
 
 ---
 
+## **EPIC 5 : Interface d’administration complète pour la gestion et la modération de la plateforme**
+
+### **User Story 5.1 : Accès au tableau de bord centralisé de l'administration**  
+**En tant qu'administrateur**, **je veux accéder à un tableau de bord centralisé listant toutes les demandes de validation de studios et autres actions à traiter**, afin de gérer efficacement la plateforme.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je me connecte en tant qu'administrateur  
+  *Lorsque* j'accède au tableau de bord  
+  *Alors* toutes les demandes en attente (inscriptions de studios, signalements, etc.) s'affichent clairement.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'un problème technique empêche le chargement du tableau de bord  
+  *Lorsque* j'essaie d'accéder à cette page  
+  *Alors* un message d'erreur s'affiche et l'accès au tableau de bord est temporairement indisponible.
+
+---
+
+### **User Story 5.2 : Validation ou rejet des inscriptions de studios**  
+**En tant qu'administrateur**, **je veux pouvoir examiner les détails d'une demande d'inscription d'un studio et la valider ou la rejeter en fonction des critères de qualité**, afin de garantir une offre fiable sur la plateforme.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* qu'un studio soumet une demande avec toutes les informations requises  
+  *Lorsque* je vérifie et valide la demande  
+  *Alors* le studio est approuvé et mis en ligne, et le propriétaire reçoit une notification de validation.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'un studio ne respecte pas certains critères (ex : absence de photos, description insuffisante)  
+  *Lorsque* j'examine la demande  
+  *Alors* je la rejette et un message explicatif est envoyé au propriétaire.
+
+---
+
+### **User Story 5.3 : Gestion des demandes de suppression/modification des studios**  
+**En tant qu'administrateur**, **je veux pouvoir traiter les demandes de suppression ou modification d'un studio faites par les propriétaires**, afin de maintenir la qualité et l'exactitude des informations sur la plateforme.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* qu'un propriétaire soumet une demande de suppression/modification  
+  *Lorsque* j'examine et approuve la demande  
+  *Alors* le changement est effectué et le propriétaire est notifié.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que la demande comporte des informations insuffisantes ou qu'une erreur système survient  
+  *Lorsque* j'essaie de la traiter  
+  *Alors* un message d'erreur est généré et la demande reste en attente de clarification.
+
+---
+
+### **User Story 5.4 : Outils de modération des contenus**  
+**En tant qu'administrateur**, **je veux pouvoir modérer les avis, photos et descriptions publiés sur la plateforme**, afin de garantir qu'ils respectent les standards de qualité.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* qu'un contenu signalé apparaît dans la liste de modération  
+  *Lorsque* je le valide ou le supprime  
+  *Alors* le contenu est mis à jour (approuvé ou retiré) et l'action est enregistrée dans le journal des modérations.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'une erreur survient lors de la tentative de modération (ex : problème de connexion)  
+  *Lorsque* j'essaie de traiter le contenu  
+  *Alors* un message d'erreur s'affiche et l'action de modération n'est pas enregistrée.
+
+---
+
+## **EPIC 7 : Système de notifications et alertes en temps réel**
+
+### **User Story 7.1 : Réception de notifications en temps réel pour les actions importantes**  
+**En tant qu'utilisateur** (artiste ou propriétaire), **je veux recevoir des notifications (par email, SMS ou push) dès qu'une action importante (réservation, modification, réponse à un avis) est réalisée**, afin de rester informé en temps réel.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* qu'une action (par exemple, une réservation confirmée) est effectuée  
+  *Lorsque* l'action est finalisée  
+  *Alors* une notification est envoyée immédiatement sur mon appareil selon mes préférences.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'une défaillance technique empêche l'envoi de notifications  
+  *Lorsque* une action est réalisée  
+  *Alors* aucune notification n'est reçue et un log d'erreur est généré pour le support technique.
+
+---
+
+### **User Story 7.2 : Configuration des préférences de notifications**  
+**En tant qu'utilisateur**, **je veux pouvoir configurer mes préférences de notifications (choix du canal, fréquence, type d'alertes)**, afin d'avoir un contrôle personnalisé sur les informations reçues.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que j'accède aux paramètres de notifications dans mon profil  
+  *Lorsque* je modifie mes préférences et que je sauvegarde  
+  *Alors* les notifications futures suivent ces nouveaux paramètres.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'une erreur système survient lors de la sauvegarde des préférences  
+  *Lorsque* je tente de mettre à jour mes réglages  
+  *Alors* un message d'erreur m'informe que les modifications n'ont pas pu être enregistrées.
+
+---
+
+### **User Story 7.3 : Alertes administratives pour incidents critiques**  
+**En tant qu'administrateur**, **je veux recevoir des alertes en cas d'échec de processus critiques (paiement échoué, problème de messagerie)**, afin d'intervenir rapidement.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* qu'un incident critique survient (ex : paiement refusé)  
+  *Lorsque* le système détecte l'incident  
+  *Alors* une alerte est immédiatement envoyée à mon interface d'administration et par email.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'un problème technique empêche l'envoi des alertes  
+  *Lorsque* l'incident survient  
+  *Alors* l'alerte n'est pas transmise et un rapport d'erreur est généré pour analyse ultérieure.
+
+---
+
 Voici un tableau récapitulatif des User Stories (US) classées par priorité, de la plus haute (000) à la moins haute (031) :
 
 | Numéro de l'EPIC | Numéro de la US | Titre de la US                                                                              | Priorité |
