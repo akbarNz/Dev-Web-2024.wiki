@@ -64,3 +64,142 @@ Pour rappel, une US analysée comporte :
 Fournir également avant d'implémenter : 
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+
+## **EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée**
+
+### **User Story 1.1 : Inscription classique avec sélection de rôle** (par Akbar Nzeyimana) 
+**En tant qu'utilisateur** (artiste ou propriétaire), **je veux pouvoir m'inscrire en remplissant un formulaire qui me permet de sélectionner mon rôle et de fournir mes informations de base**, afin de créer mon compte sur la plateforme.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je saisis toutes les informations requises (nom, email valide, mot de passe conforme, sélection de rôle)  
+  *Lorsque* je soumets le formulaire d'inscription  
+  *Alors* je reçois un message indiquant que mon inscription est en attente de vérification par email/SMS.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je laisse un champ obligatoire vide ou saisis une adresse email invalide  
+  *Lorsque* je tente de soumettre le formulaire  
+  *Alors* un message d'erreur s'affiche m'indiquant de corriger les informations et l'inscription n'est pas acceptée.
+
+---
+
+### **User Story 1.2 : Vérification par email/SMS**  (par Akbar Nzeyimana)
+**En tant qu'utilisateur inscrit**, **je veux recevoir un code de vérification par email ou SMS et le saisir dans la plateforme**, afin de confirmer mon identité et activer mon compte.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que j'ai fourni une adresse email/SMS valide lors de l'inscription  
+  *Lorsque* je reçois le code et que je le saisis correctement dans le champ dédié  
+  *Alors* mon compte est activé et je suis redirigé vers mon tableau de bord.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je saisis un code incorrect ou expiré  
+  *Lorsque* je tente de valider mon compte  
+  *Alors* un message d'erreur m'informe que le code est invalide et me propose de renvoyer un nouveau code.
+
+---
+
+### **User Story 1.3 : Authentification à deux facteurs lors de la connexion**  (par Akbar Nzeyimana)
+**En tant qu'utilisateur**, **je veux pouvoir me connecter avec mon identifiant et mot de passe, suivi de la saisie d'un code d'authentification à deux facteurs**, afin de renforcer la sécurité de mon compte.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je saisis mon identifiant et mon mot de passe corrects  
+  *Lorsque* je reçois et saisis le code d'authentification envoyé sur mon appareil  
+  *Alors* je suis connecté et redirigé vers ma page d'accueil.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je saisis un mot de passe ou un code d'authentification incorrect  
+  *Lorsque* je tente de me connecter  
+  *Alors* un message d'erreur m'informe que les informations sont erronées et la connexion est refusée.
+
+---
+
+### **User Story 1.4 : Inscription via réseaux sociaux** (par Akbar Nzeyimana)  
+**En tant qu'utilisateur**, **je veux pouvoir m'inscrire et me connecter via mes comptes Google ou Facebook**, afin de simplifier le processus d'inscription.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je clique sur le bouton de connexion via Google/Facebook  
+  *Lorsque* l'authentification via le réseau social est validée  
+  *Alors* mon compte est créé (ou connecté) automatiquement et je suis redirigé vers mon tableau de bord.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que l'authentification via le réseau social échoue (problème de token ou compte non autorisé)  
+  *Lorsque* je tente de me connecter via Google/Facebook  
+  *Alors* un message d'erreur s'affiche m'informant que l'authentification a échoué et je reste sur la page de connexion.
+
+---
+
+## **EPIC 2 : Recherche et réservation de studios avec filtres avancés et gestion dynamique des réservations**
+
+### **User Story 2.1 : Recherche de studios par localisation sur carte interactive**  (par Akbar Nzeyimana)
+**En tant qu'artiste**, **je veux rechercher des studios par ville ou via une carte interactive qui utilise la géolocalisation**, afin de visualiser les studios disponibles autour de moi.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je saisis le nom d'une ville ou que j'autorise l'accès à ma géolocalisation  
+  *Lorsque* je lance la recherche  
+  *Alors* une carte s'affiche avec des marqueurs indiquant les studios disponibles dans la zone recherchée.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que j'entre une ville inexistante ou que l'accès à la géolocalisation est refusé  
+  *Lorsque* je lance la recherche  
+  *Alors* un message d'erreur ou une notification indique qu'aucun studio n'est trouvé ou que la permission est nécessaire.
+
+---
+
+### **User Story 2.2 : Filtrage avancé des studios**  (par Akbar Nzeyimana)
+**En tant qu'artiste**, **je veux pouvoir filtrer les résultats de recherche par prix, équipements, disponibilité, et avis**, afin d'affiner ma recherche du studio idéal.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je définis des filtres (par exemple, prix maximum, type d'équipement requis)  
+  *Lorsque* je lance la recherche  
+  *Alors* les résultats affichés correspondent précisément aux critères définis.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que je sélectionne des filtres contradictoires (par exemple, un prix trop bas associé à des équipements haut de gamme)  
+  *Lorsque* je lance la recherche  
+  *Alors* un message m'indique qu'aucun studio ne correspond à ces critères ou que les filtres doivent être ajustés.
+
+---
+
+### **User Story 2.3 : Réservation d'un studio**  (par Akbar Nzeyimana)
+**En tant qu'artiste**, **je veux pouvoir réserver un studio en fournissant les informations nécessaires et en validant ma réservation via un système sécurisé**, afin de confirmer ma session d'enregistrement.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je sélectionne un studio et sa disponibilité correspond à mes besoins  
+  *Lorsque* je remplis le formulaire de réservation et confirme le paiement  
+  *Alors* ma réservation est confirmée et je reçois une notification de confirmation.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que le studio devient indisponible ou que les informations de paiement sont incorrectes  
+  *Lorsque* je tente de finaliser la réservation  
+  *Alors* un message d'erreur s'affiche m'informant du problème et la réservation n'est pas enregistrée.
+
+---
+
+### **User Story 2.4 : Modification de réservation dans un délai défini**  (par Akbar Nzeyimana)
+**En tant qu'artiste**, **je veux pouvoir modifier ma réservation (par exemple, changer l'heure ou la date) dans l'heure qui suit la confirmation**, afin d'ajuster mes plans en cas de besoin.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je suis dans la fenêtre de modification (moins d'une heure après réservation)  
+  *Lorsque* je modifie les détails de ma réservation et que je confirme les changements  
+  *Alors* les modifications sont enregistrées et je reçois une notification de mise à jour.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* que j'essaie de modifier ma réservation après l'expiration du délai d'une heure  
+  *Lorsque* je tente de soumettre les modifications  
+  *Alors* un message d'erreur m'informe que le délai de modification est dépassé et les changements ne sont pas acceptés.
+
+---
+
+### **User Story 2.5 : Sauvegarde de studios en favoris**  (par Akbar Nzeyimana)
+**En tant qu'artiste**, **je veux pouvoir ajouter des studios à mes favoris**, afin de les retrouver rapidement lors de futures recherches.
+
+- **Scénario 1 (Succès)** :  
+  *Étant donné* que je clique sur l'icône "favori" d'un studio  
+  *Lorsque* l'action est exécutée  
+  *Alors* le studio est ajouté à ma liste de favoris et accessible depuis mon profil.
+
+- **Scénario 2 (Échec)** :  
+  *Étant donné* qu'il y a une défaillance du serveur ou un problème de synchronisation  
+  *Lorsque* je clique sur l'icône "favori"  
+  *Alors* un message d'erreur m'informe que l'action n'a pas pu être réalisée et le studio n'est pas sauvegardé.
+
+---
