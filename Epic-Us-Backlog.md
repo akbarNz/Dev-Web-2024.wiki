@@ -74,6 +74,31 @@ Mise à jour facile des informations du profil et des studios, tableau de bord a
 
 ---
 
+# EPIC 5 : Interface d’administration complète pour la gestion et la modération de la plateforme (Par Simon Dierickx)
+
+**Description :**  
+Tableau de bord centralisé pour la validation et modération des studios, automatisation des vérifications (checklist, algorithmes), gestion des demandes de suppression/modification et communication interne avec les propriétaires.
+
+**Fonctionnalités :**
+- Tableau de bord centralisé pour la validation des studios avec outils d’automatisation (checklist, algorithmes) pour garantir la qualité.
+- Gestion des demandes de suppression/modification des studios avec système de notifications pour les administrateurs et propriétaires.
+- Outils de modération des contenus (avis, photos, descriptions) et reporting des abus ou signalements.
+- Interface de communication interne pour échanger avec les propriétaires concernant les décisions administratives.
+
+---
+
+# EPIC 7 : Système de Notifications et Alertes en Temps Réel (Par Simon Dierickx)
+
+**Description :**  
+Mise en place d’un système de notifications personnalisées pour informer les utilisateurs des mises à jour importantes, rappels de sessions et changements de réservation.
+
+**Fonctionnalités :**
+- Notifications par email, SMS ou push (sur mobile).
+- Alertes personnalisables pour les propriétaires (nouvelles réservations, modifications) et les artistes (rappels de session, confirmations).
+- Interface de gestion des préférences de notifications pour chaque utilisateur.
+
+---
+
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
