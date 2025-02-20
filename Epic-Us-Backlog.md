@@ -46,6 +46,19 @@ Carte interactive et géolocalisation, filtres détaillés (prix, équipements, 
 - Notifications et rappels automatiques pour toutes les étapes de la réservation.
 
 ---
+# EPIC 4 : Gestion du profil propriétaire avec tableaux de bord avancés et outils de communication
+
+**Description :**  
+Mise à jour facile des informations du profil et des studios, tableau de bord analytique interactif (chiffre d’affaires, taux d’occupation, etc.), historique des réservations et gestion des avis avec outils de communication intégrés.
+
+**Fonctionnalités :**
+- Modification et gestion complète des informations du profil et des studios avec mises à jour rapides.
+- Tableau de bord analytique interactif affichant des données clés (chiffre d’affaires, taux d’occupation, périodes de haute demande) et permettant l’export de rapports.
+- Gestion des réservations avec historique détaillé et options de modification/annulation.
+- Réponses aux avis et gestion des commentaires via une interface dédiée.
+- Système de messagerie sécurisé pour échanger directement avec les artistes.
+
+---
 
 # 3. User Stories
 
