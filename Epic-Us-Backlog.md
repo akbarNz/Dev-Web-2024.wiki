@@ -47,20 +47,6 @@ Carte interactive et géolocalisation, filtres détaillés (prix, équipements, 
 
 ---
 
-# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations
-
-**Description :**  
-Personnalisation avancée du profil artiste (photo, bio, préférences), historique détaillé des réservations avec filtres, gestion et réponse aux avis, et intégration d’un système de messagerie interne.
-
-**Fonctionnalités :**
-- Modification et suppression du profil avec options de personnalisation (photo, bio, préférences).
-- Historique détaillé des réservations avec filtres par date, statut et possibilité de réévaluer ou reprogrammer des sessions.
-- Consultation et réponse aux avis, avec affichage clair des échanges et feedbacks.
-- Intégration d’un système de messagerie pour faciliter la communication avec les propriétaires et le support.
-
----
-
-
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
