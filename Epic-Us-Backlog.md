@@ -196,7 +196,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 2.2 : Filtrage avancé des studios**  (par Akbar Nzeyimana)
+### **User Story 2.2 : Filtrage avancé des studios**  (par Benjamin Wera)
 **En tant qu'artiste**, **je veux pouvoir filtrer les résultats de recherche par prix, équipements, disponibilité, et avis**, afin d'affiner ma recherche du studio idéal.
 
 - **Scénario 1 (Succès)** :  
