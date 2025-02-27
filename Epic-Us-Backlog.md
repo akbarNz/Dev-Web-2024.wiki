@@ -21,7 +21,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
-# EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée (par Akbar Nzeyimana)
+# EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée
 
 **Description :**  
 Inscription sécurisée (vérification email/SMS, authentification à deux facteurs) avec création de profils dédiés pour artistes et propriétaires. Inclus un formulaire complet pour l’ajout et la gestion de studios.
@@ -34,7 +34,7 @@ Inscription sécurisée (vérification email/SMS, authentification à deux facte
 
 ---
 
-# EPIC 2 : Recherche et réservation de studios avec filtres avancés et gestion dynamique des réservations (par Akbar Nzeyimana)
+# EPIC 2 : Recherche et réservation de studios avec filtres avancés et gestion dynamique des réservations
 
 **Description :**  
 Carte interactive et géolocalisation, filtres détaillés (prix, équipements, disponibilités, etc.), système de réservation intuitif avec confirmation immédiate, options de modification/annulation dans un délai défini, et gestion des studios favoris.
@@ -47,7 +47,7 @@ Carte interactive et géolocalisation, filtres détaillés (prix, équipements, 
 
 ---
 
-# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations (par Yann Vandermeulen)
+# EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations
 
 **Description :**  
 Personnalisation avancée du profil artiste (photo, bio, préférences), historique détaillé des réservations avec filtres, gestion et réponse aux avis, et intégration d’un système de messagerie interne.
@@ -74,7 +74,7 @@ Mise à jour facile des informations du profil et des studios, tableau de bord a
 
 ---
 
-# EPIC 5 : Interface d’administration complète pour la gestion et la modération de la plateforme (Par Simon Dierickx)
+# EPIC 5 : Interface d’administration complète pour la gestion et la modération de la plateforme
 
 **Description :**  
 Tableau de bord centralisé pour la validation et modération des studios, automatisation des vérifications (checklist, algorithmes), gestion des demandes de suppression/modification et communication interne avec les propriétaires.
@@ -87,7 +87,7 @@ Tableau de bord centralisé pour la validation et modération des studios, autom
 
 ---
 
-# EPIC 7 : Système de Notifications et Alertes en Temps Réel (Par Simon Dierickx)
+# EPIC 7 : Système de Notifications et Alertes en Temps Réel
 
 **Description :**  
 Mise en place d’un système de notifications personnalisées pour informer les utilisateurs des mises à jour importantes, rappels de sessions et changements de réservation.
