@@ -119,7 +119,7 @@ Fournir également avant d'implémenter :
 
 ## **EPIC 1 : Inscription et authentification multi-rôles avec vérification sécurisée**
 
-### **User Story 1.1 : Inscription classique avec sélection de rôle** (par Akbar Nzeyimana) 
+### **User Story 1.1 : Inscription classique avec sélection de rôle** 
 **En tant qu'utilisateur** (artiste ou propriétaire), **je veux pouvoir m'inscrire en remplissant un formulaire qui me permet de sélectionner mon rôle et de fournir mes informations de base**, afin de créer mon compte sur la plateforme.
 
 - **Scénario 1 (Succès)** :  
@@ -134,7 +134,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 1.2 : Vérification par email/SMS**  (par Akbar Nzeyimana)
+### **User Story 1.2 : Vérification par email/SMS**
 **En tant qu'utilisateur inscrit**, **je veux recevoir un code de vérification par email ou SMS et le saisir dans la plateforme**, afin de confirmer mon identité et activer mon compte.
 
 - **Scénario 1 (Succès)** :  
@@ -149,7 +149,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 1.3 : Authentification à deux facteurs lors de la connexion**  (par Akbar Nzeyimana)
+### **User Story 1.3 : Authentification à deux facteurs lors de la connexion**
 **En tant qu'utilisateur**, **je veux pouvoir me connecter avec mon identifiant et mot de passe, suivi de la saisie d'un code d'authentification à deux facteurs**, afin de renforcer la sécurité de mon compte.
 
 - **Scénario 1 (Succès)** :  
@@ -164,7 +164,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 1.4 : Inscription via réseaux sociaux** (par Akbar Nzeyimana)  
+### **User Story 1.4 : Inscription via réseaux sociaux**  
 **En tant qu'utilisateur**, **je veux pouvoir m'inscrire et me connecter via mes comptes Google ou Facebook**, afin de simplifier le processus d'inscription.
 
 - **Scénario 1 (Succès)** :  
@@ -211,7 +211,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 2.3 : Réservation d'un studio**  (par Akbar Nzeyimana)
+### **User Story 2.3 : Réservation d'un studio**  (par Simon)
 **En tant qu'artiste**, **je veux pouvoir réserver un studio en fournissant les informations nécessaires et en validant ma réservation via un système sécurisé**, afin de confirmer ma session d'enregistrement.
 
 - **Scénario 1 (Succès)** :  
@@ -226,7 +226,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 2.4 : Modification de réservation dans un délai défini**  (par Akbar Nzeyimana)
+### **User Story 2.4 : Modification de réservation dans un délai défini**
 **En tant qu'artiste**, **je veux pouvoir modifier ma réservation (par exemple, changer l'heure ou la date) dans l'heure qui suit la confirmation**, afin d'ajuster mes plans en cas de besoin.
 
 - **Scénario 1 (Succès)** :  
@@ -241,7 +241,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 2.5 : Sauvegarde de studios en favoris**  (par Akbar Nzeyimana)
+### **User Story 2.5 : Sauvegarde de studios en favoris**
 **En tant qu'artiste**, **je veux pouvoir ajouter des studios à mes favoris**, afin de les retrouver rapidement lors de futures recherches.
 
 - **Scénario 1 (Succès)** :  
@@ -273,7 +273,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 3.2 : Consultation de l'historique des réservations**  (par Yann Vandermeulen)
+### **User Story 3.2 : Consultation de l'historique des réservations**
 **En tant qu'artiste**, **je veux consulter un historique détaillé de mes réservations (filtrable par date et statut)**, afin de suivre mes sessions passées et à venir.
 
 - **Scénario 1 (Succès)** :  
@@ -288,7 +288,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 3.3 : Publication et consultation d'avis sur un studio**  (par Yann Vandermeulen)
+### **User Story 3.3 : Publication et consultation d'avis sur un studio**
 **En tant qu'artiste**, **je veux pouvoir laisser un avis sur un studio et consulter les réponses des propriétaires**, afin de partager mon expérience et d'obtenir des retours.
 
 - **Scénario 1 (Succès)** :  
@@ -303,7 +303,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 3.4 : Utilisation de la messagerie interne**  (par Yann Vandermeulen)
+### **User Story 3.4 : Utilisation de la messagerie interne**
 **En tant qu'artiste**, **je veux pouvoir envoyer et recevoir des messages via la messagerie intégrée**, afin de communiquer facilement avec les propriétaires ou le support.
 
 - **Scénario 1 (Succès)** :  
