@@ -241,7 +241,7 @@ Fournir également avant d'implémenter :
 
 ---
 
-### **User Story 2.5 : Sauvegarde de studios en favoris**
+### **User Story 2.5 : Sauvegarde de studios en favoris**(par Théo Gheysens)
 **En tant qu'artiste**, **je veux pouvoir ajouter des studios à mes favoris**, afin de les retrouver rapidement lors de futures recherches.
 
 - **Scénario 1 (Succès)** :  
