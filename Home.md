@@ -24,8 +24,15 @@ https://www.figma.com/proto/eDBNE8waYiVBlY7ilOUPPNns/ZikFreak-Mockup?node-id=2-2
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Pour le Backend nous avons choisi de prendre _node.js_, _Express_, _Postgre_
+  **Node.js : On a décidé de prendre node.js car il est très réputé pour gérer la communication entre la base de données et le serveur, et nous permet également de pouvoir faire tourner un petit serveur en local afin de pouvoir voir si nos différentes requêtes sont exploitables ou non. 
+  **Express : Express qui est un complément de node.js, on à choisi de l'utiliser car comme fetch, il est facile d'utilisation et de compréhension, la mise en place de route qui nous permettent de communiquer avec _postgre_ est facile et rapide à mettre en oeuvre.
+  **Postgre : au début un peu dubitatif, mais au final un base de données complête et facile d'accès et de compréhension, on a choisi cette base de donnée afin d'apprendre de nouvelles interfaces nous permettant de gérer les données de nos applications. De plus, en gestion de données sql peu d'interface était disponible.
+
+
+* Frontend : Pour le Frontend nous avons choisi d'utiliser _React.js_
+  **React.js : Très connu dans le monde du développment, le react propose une large gamme de composant qui permette de faire une application propre. On a hésiter avec angular, mais en entendant que le react était plus modulable, on à donc décider de partir sur celui-ci. De plus, le react est plus léger et simple de compréhension qu'angular à en croire les dires sur les différents forum.
+
 * ... 
 
 ## Site du projet
