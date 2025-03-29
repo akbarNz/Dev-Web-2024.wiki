@@ -3,7 +3,7 @@
 1. [Sujet et Groupe](https://github.com/EphecLLN/Dev-Web-2024/wiki/Home)
 
 2. 
-   [2.a Analyse des besoins](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins)
+   [2.a Analyse des besoins](https://github.com/[akbarNz](https://github.com/akbarNz)/Dev-Web-2024/wiki/Analyse-des-besoins)
    - [Description du client](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins#Description-du-client)
    - [Description du projet](https://github.com/EphecLLN/Dev-Web-2024/wiki/Analyse-des-besoins#Description-du-projet)
 
