@@ -31,6 +31,7 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 [US 2.1 personnel : Akbar Nzeyimana](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-21--recherche-de-studios-par-localisation-sur-carte-interactive--par-akbar-nzeyimana)
 
+[US 2.2 personnel : Benjamin Wera](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera)
 
 
 
