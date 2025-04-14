@@ -6,8 +6,47 @@
 ```
 ## 1. Les données dans Firebase
 
+Les données qui seront utilisées dans firebase, sont des données qui seront utiles pour le projet d'électronique. Les données qui sont stocker dans la base de donnée firebase sont envoyées grâce à ce morceau de code : 
+
+`try {
+      // Envoi à Firebase
+      await addDoc(collection(db, "reservations"), {
+        nbr_personne: reservationData.nbr_personne,
+        firebase_created_at: serverTimestamp()
+      });
+
+      // Envoi à votre backend
+      const response = await fetch("http://localhost:5001/reserve", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(reservationData),
+      });
+
+      if (!response.ok) throw new Error("Erreur backend");
+      
+      const result = await response.json();
+      alert("Réservation enregistrée avec succès !");
+    } catch (error) {
+      console.error("Erreur:", error);
+      alert(`Erreur lors de l'enregistrement: ${error.message}`);
+    } finally {
+      setIsSubmitting(false);
+    }`
+
+Et grâce à ce formulaire : 
+
+<img width="1173" alt="image" src="https://github.com/user-attachments/assets/da46d055-d34f-4e39-98be-c3a44b94c10b" />
+
+
 ## 2. Enregistrement de données
 
+L'enregistrement des données se fait dans une base de données connectée à notre projet firebase et est écrit sous ce format : 
+
+<img width="1111" alt="image" src="https://github.com/user-attachments/assets/716cdc64-12a3-4d5c-b130-4f7039a24ffe" />
+
+
 ## 3. Récupération de données
+
+Pour le moment, nous n'avons pas encore intégré firebase au projet d'électronique.
 
 ## 4. Infos utiles pour comprendre le travail effectué et l'utilisation de Firebase au sein de votre projet
