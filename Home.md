@@ -1,4 +1,4 @@
-# Dev Web - Groupe [12] - Projet [nom_projet]
+# Dev Web - Groupe [12] - ZikeFreak
 
 ## Membres du groupe
 
