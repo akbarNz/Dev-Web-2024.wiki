@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-DIERICKX Simon | Mister-DS | [Lien US] | [Lien US] 
+DIERICKX Simon | Mister-DS | https://github.com/users/akbarNz/projects/1?pane=issue&itemId=99663019&issue=akbarNz%7CDev-Web-2024%7C20 | [Lien US] 
 WERA Benjamin | benjosephec | [https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera] | [Lien US] 
 VANDERMEULEN Yann | Yannvdm | [Lien US] | [Lien US] 
 GHEYSENS Théo | [pseudo] | [Lien US] | [Lien US] 
