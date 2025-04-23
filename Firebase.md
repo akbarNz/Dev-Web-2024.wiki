@@ -55,4 +55,6 @@ Pour notre projet d'électronique, nous utilisons différents composants tels qu
 
 - Raspberry pi pico w --> rôle microcontroleur
 - led RGB --> Rôle affichage de la limite 
-- 
+- Décodeur (4511) --> rôle récupérer les signaux et les transmettre aux afficheurs 7 segments.
+- Afficheurs 7 segments --> rôle affiché le nombre de personnes qui sont passées devant les détecteurs.
+- Résistance --> Afin de ne pas cramer les leds avec le courant.
