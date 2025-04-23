@@ -47,6 +47,6 @@ L'enregistrement des données se fait dans une base de données connectée à no
 
 ## 3. Récupération de données
 
-Pour le moment, nous n'avons pas encore intégré firebase au projet d'électronique.
+Le but suivant est de récupérer les informations de la base de données firebase et des implémentés dans notre projet. Pour ce fait, nous travaillons sur un Raspberry pi pico w qui nous sert de microcontrôleur. Celui-ci permet la communication entre la base de donnée et le projet qui Si le nombre de personnes dans la pièce (capteur qui compte) est inférieur que la base de donnée, led en vert, si le nombre est le même, les leds sont mises en jaune s'il est supérieur, led rouge.
 
 ## 4. Infos utiles pour comprendre le travail effectué et l'utilisation de Firebase au sein de votre projet
