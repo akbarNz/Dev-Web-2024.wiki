@@ -23,38 +23,162 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+Code source (frontend et backend)
+
+Confidentialité : Le code source contient la logique métier et potentiellement des secrets hardcodés (bien que ce soit une mauvaise pratique). Sa divulgation pourrait permettre de trouver des failles de sécurité.
+Intégrité : Une modification non autorisée du code pourrait introduire des vulnérabilités ou des backdoors.
+Disponibilité : L'accès au code est nécessaire pour la maintenance et l'évolution de l'application.
+
+Base de données (Postgres)
+
+Confidentialité : Contient des données sensibles (informations personnelles des clients, mots de passe potentiellement, données de réservation).
+Intégrité : Les données doivent rester fiables pour le bon fonctionnement de l'application de réservation.
+Disponibilité : L'accès aux données est crucial pour le fonctionnement de l'application - sans base de données, impossible de gérer les réservations.
+
+Serveur (VPS)
+
+Confidentialité : Le serveur héberge l'ensemble de l'infrastructure et pourrait contenir des fichiers de configuration avec des informations sensibles (comme votre fichier .env).
+Intégrité : Un système compromis pourrait exécuter des processus malveillants ou modifier le comportement de l'application.
+Disponibilité : Le serveur doit être accessible pour que l'application fonctionne correctement.
+
+Fichiers de configuration (.env, nginx.conf)
+
+Confidentialité : Contiennent des informations sensibles comme les identifiants de base de données, clés API et autres secrets.
+Intégrité : Une modification non autorisée pourrait rediriger le trafic vers des sites malveillants ou compromettre la sécurité.
+Disponibilité : Nécessaires au bon fonctionnement du système.
+
+Certificats SSL
+
+Confidentialité : Les clés privées doivent rester secrètes.
+Intégrité : Des certificats compromis pourraient permettre des attaques man-in-the-middle.
+Disponibilité : Nécessaires pour la communication HTTPS sécurisée.
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
-  - avec quelle probabilité 
-  - et quel impact de l'attaque qui résulterait de cette menace.  
+Risques Critiques
 
-Classez ces menaces en fonction du risque.]
+Exposition de secrets (.env)
+
+Probabilité : Élevée
+Impact : Critique
+Risque : Critique
+
+
+Accès non sécurisé à la base de données
+
+Probabilité : Moyenne
+Impact : Critique
+Risque : Élevé
+
+Risques Élevés
+
+Pare-feu insuffisant
+
+Probabilité : Moyenne
+Impact : Élevé
+Risque : Élevé
+
+Faiblesse des secrets JWT
+
+Probabilité : Moyenne
+Impact : Élevé
+Risque : Élevé
+
+Risques Moyens
+
+Attaques par injection (SQL, XSS)
+
+Probabilité : Faible
+Impact : Moyen
+Risque : Moyen 
 
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+Fichiers sensibles
+
+Restriction des permissions : chmod 600 .env 
+Stockage sécurisé des secrets hors du dépôt Git
+
+Base de données
+
+Requêtes paramétrées (déjà implémenté)
+Restriction des connexions par IP
+Utilisateur DB avec privilèges limités
+
+Serveur/Réseau
+
+Configuration pare-feu: limiter aux ports essentiels (80, 443, 22)
+Redirection HTTP→HTTPS (implémenté dans nginx.conf)
+Certificats SSL/TLS (implémenté)
+
+Application
+
+Hachage bcrypt pour mots de passe (implémenté)
+Secret JWT fort et aléatoire
+Validation des entrées utilisateurs
+
+
+Maintenance
+
+Mises à jour régulières des dépendances
+Suppression du code inutilisé
 
 ## 1.4 Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+Surveillance des logs
 
-## 1.5 Diagramme de flux de données
+Configuration de logs Nginx pour suivre les tentatives d'accès suspects
+Analyse régulière des logs d'authentification (/var/log/auth.log)
+Mise en place d'alertes pour les erreurs critiques
 
+Monitoring
+
+Utilisation d'un service de monitoring (ex: Uptime Robot) pour la disponibilité
+Surveillance de l'utilisation des ressources (CPU, RAM, disque)
+Alertes en cas d'activité anormale
+
+Responsabilités
+
+Administrateur système (vous) pour la maintenance serveur
+Développeurs pour la sécurité du code source
+Revues périodiques des permissions et configurations
+
+Vérifications régulières
+
+Audits de sécurité mensuels
+Tests des sauvegardes
+Vérification des mises à jour de sécurité
 
 # 2. Sécurisation
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+Serveur
+
+HTTPS obligatoire avec certificat Let's Encrypt (visible dans nginx.conf)
+Utilisation de Docker pour isoler les services (visible dans compose.yml)
+Pare-feu UFW activé pour limiter les connexions entrantes
+
+Application
+
+Authentification JWT avec expiration des tokens
+Hachage des mots de passe avec bcrypt (10 rounds de salt)
+Validation des entrées utilisateur côté client et serveur
+Requêtes paramétrées pour éviter les injections SQL
+
+Base de données
+
+Accès via variables d'environnement (pas de credentials hardcodés)
+Séparation des privilèges entre utilisateurs
+Connexions sécurisées avec PostgreSQL
+
+Configuration
+
+Secrets stockés dans .env (à protéger davantage avec chmod 600)
+Headers HTTP sécurisés dans Nginx
+Configuration TLS optimisée (TLSv1.2/1.3 uniquement)
 
 # 3. Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Nous avons utilisé _gitingest_ afin de récupérer notre fichier et demander à une ia où étaient nos failles. Elle nous à indiquer et nous avons corrigé celles-ci
 
 # 4. Cadre légal
 
