@@ -23,7 +23,7 @@ On utilise différentes manière notre API :
 
 1) La connexion à la base de données.
 
-![image](https://github.com/user-attachments/assets/e01c75b8-ff16-4ccf-9967-b036efe3e150)
+Utilisation d'un .env pour mettre les informations pour se connecter à la db
 
 ###Explications : 
 
