@@ -8,16 +8,72 @@
 + Les étudiants présentent sur le wiki la manière dont le code est déployé en production : moment, étapes, outils et protocoles utilisés, …  
 + Le groupe explique dans le wiki l'automatisation (CI/CD) qui aurait été mis en place.
 ```
-
 ## 1. Choix du serveur d'hébergement
+## 2. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Pour le déploiement, nous avons décidé de le faire sur le vps fournit par l'éphec. Pour ce faire, nous avons donc mis en place notre architecture de fichier comme ceci : 
+
+![image](https://github.com/user-attachments/assets/7a1e8cda-9807-439e-b9e3-141e6bef6ce0)
+
+Dans ce dossier nommé `site_dev` nous retrouvons différents dossiers et fichiers tels que : 
+
+- Fichier_DB : concerne le fichier contenant notre base de donnée.
+- backend : dossier contenant tous les fichiers pour le backend
+- compose.yml : qui nous sert à construire notre projet pour le déployer.
+- frontend : dossier qui sert à stocker les fichiers utiles pour le frontend 
+- nginx.conf : qui nous sert de fichier de configuration pour le proxy, le https, le ssl/tls, etc...
+
+Ensuite, nous avons des dossiers et fichiers dans le dossier /backend : 
+
+![image](https://github.com/user-attachments/assets/1cf7027d-547b-4b48-b6e5-58134caacaad)
+
+- DockerFile : ce fichier est utilisé pour créer un container afin de construire notre application.
+- Controllers : ce dossier est utile pour recentrer tout le code communiquant avec la base de donnée.
+- db : configuration de la connexion avec la db.
+- firebase : fichier de configuration pour se connecter à firebase
+- middleware : dossier contenant des fichiers pour l'authentification.
+- routes : dossier contenant tous les fichiers des routes qui communique avec les controllers et donc la db.
+- server : ce fichier nous sert de point d'entrée communique avec le front comme le back
+
+Pour terminer, nous avons un dossier /frontend : 
+
+![image](https://github.com/user-attachments/assets/b2456baa-e361-44f0-a16b-689d2b2c3324)
+
+- DockerFile : ce fichier est utilisé pour créer un container afin de construire notre application.
+- public : ce dossier gère les différentes parties de notre application react tel que le favicon, la SPA, etc..
+- src : dans ce dossier, nous avons des sous dossiers : 
+
+![image](https://github.com/user-attachments/assets/531a9610-f90d-45a7-93a7-89fff6ad4400)
+
+Les plus importants sont : 
+- components : qui gère tous les fichiers en .js pour notre application.
+- styles : qui gère le côté css de l'application.
+- App : qui est la SPA de notre site.
+
+Voici la configuration de nos Dockerfile : 
+
+/backend : 
+
+![image](https://github.com/user-attachments/assets/1ce107cc-63a5-465d-b725-600244b52c39)
+
+/frontend : 
+
+![image](https://github.com/user-attachments/assets/1368d483-bc27-44ba-8a84-689142d64c08)
+
+et notre compose.yml pour build et déployer notre application : 
+
+![image](https://github.com/user-attachments/assets/a409cbb3-e9c6-4769-b6a1-078380a5a2f5)
+
+Une fois que l'application est up vous pouvez vous rendre sur cette adresse : 
+
+https://www.l2-10.ephec-ti.be/
+
+et vous aurez ce bel aperçu : 
+
+![image](https://github.com/user-attachments/assets/5cf99767-0d11-4f2e-9ab1-a5d3ac296db5)
 
 
-## 2. Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
-
-## 3. Automatisation (CI/CD)
+## 4. Automatisation (CI/CD)
 
 
