@@ -50,7 +50,7 @@ _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comm
 
 Dierickx Simon : Je pense que l'investissement du temps était bien partagé et que les efforts ont été correctement répartis. Le travail a bien été effectué par chaque étudiant, toutes les parties ont été rendues à l'heure.
 
-Benjamin Wera : Grosse perte de temps au début du projet car mauvaise compréhension de git et react mais quand on a vraiment commencé à vouloir bien travailler tout ces défauts on très vite été réglé et l'investissement était beaucoup plus logique
+Benjamin Wera : Une grosse perte de temps au début du projet car mauvaise compréhension de git et react, nous aurions dut faire la formation dés le début du projet plutôt que de comprendre ce que nous faisions à moitié mais quand on a vraiment commencé à vouloir bien travailler tout ces défauts on très vite été réglé et l'investissement était beaucoup plus logique
 
 
 # Bilans individuels
