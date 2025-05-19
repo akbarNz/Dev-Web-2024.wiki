@@ -6,9 +6,40 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+-PostgreSql
+-Node.js
+-Express
 
 ## 1.1 Justification du choix 
+
+1. PostgreSQL (SGBD relationnel)
+# Pourquoi PostgreSQL ?
+PostgreSQL est un SGBD puissant et parfaitement adapté à notre projet car est un type de base de données relationnel qui correspond parfaitement à notre besoin d'avoir des tables liés entre elle telle que les tables :
+
+- studios,
+
+- artistes,
+
+- réservations,
+
+- favoris, etc.
+
+# Comparaison avec des alternatives : 
+
+MongoDB (NoSQL) : Mauvais choix pour notre projet car ici la relation entre entités est centrale, donc PostgreSQL est plus cohérent.
+
+# Avantages spécifiques :
+- Support des transactions ACID, essentiel pour gérer les réservations sans erreurs.
+
+- Possibilité de disposer de ‘vues' (tables virtuelles résultantes d'une requête SQL de type SELECT...).
+
+- 100 % open source.
+
+Sources : 
+- https://aws.amazon.com/fr/compare/the-difference-between-mongodb-and-postgresql/
+- https://data.sigea.educagri.fr/download/sigea/supports/PostGIS/distance/perfectionnement/M01_rappels_et_concepts/co/10_avantages_inconvenients.html
+- https://www.ibm.com/fr-fr/topics/postgresql
+
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
