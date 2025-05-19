@@ -31,15 +31,12 @@ Le client est un artiste/propriétaire de studio qui désir rendre la location d
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://www.l2-10.ephec-ti.be/)
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
-* [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/users/akbarNz/projects/1)
+* [Documentation de l'API](https://github.com/akbarNz/Dev-Web-2024/wiki/API)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
 
