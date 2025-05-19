@@ -1,11 +1,11 @@
-# Dev Web - Groupe [12] - ZikeFreak
+# Dev Web - Groupe [12] - ZikFreak
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-DIERICKX Simon | Mister-DS | https://github.com/users/akbarNz/projects/1?pane=issue&itemId=99663019&issue=akbarNz%7CDev-Web-2024%7C20 | [Lien US] 
-WERA Benjamin | benjosephec | [https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera] | [Lien US] 
+DIERICKX Simon | Mister-DS | https://github.com/users/akbarNz/projects/1?pane=issue&itemId=99663019&issue=akbarNz%7CDev-Web-2024%7C20 | [US 2.3](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-23--r%C3%A9servation-dun-studio--par-simon) 
+WERA Benjamin | benjosephec | https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera | [Lien US] 
 VANDERMEULEN Yann | Yannvdm | [Lien US] | [Lien US] 
 GHEYSENS Théo | [pseudo] | [Lien US] | [Lien US] 
 NZEYIMANA Akbar | akbarNz | [Lien US] | [Lien US]
