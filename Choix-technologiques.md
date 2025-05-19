@@ -14,6 +14,13 @@
 
 ## 1.1 Justification du choix 
 
+
+# 2. Backend : base de données
+
+- Postgresql
+
+## 2.1 Justification du choix 
+
 ### PostgreSQL :
 
 **Pourquoi PostgreSQL ?**
@@ -44,14 +51,11 @@ Sources :
 - https://data.sigea.educagri.fr/download/sigea/supports/PostGIS/distance/perfectionnement/M01_rappels_et_concepts/co/10_avantages_inconvenients.html
 - https://www.ibm.com/fr-fr/topics/postgresql
 
-
-
-
-# 2. Backend : base de données
+# 3. Frontend
 
 **[Technologies choisies avec justification]**
 
-## 2.1 Justification du choix 
+## 3.1 Justification du choix 
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
@@ -60,13 +64,6 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avons fait du Python en Q1 "
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
-
-# 3. Frontend
-
-**[Technologies choisies avec justification]**
-
-## 3.1 Justification du choix 
-
 
 # 4. Autres choix
 
