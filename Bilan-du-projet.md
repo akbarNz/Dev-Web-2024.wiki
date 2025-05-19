@@ -36,19 +36,21 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 | Type de tâche | Dierickx Simon  | Wera Benjamin | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
-| Formation     |      10h   |            |            |            |
-| Analyse US    |      5h   |            |            |            |
-| Réunion       |      25h   |            |            |            |
-| Backend       |      45h   |            |            |            |
-| Backend DB    |      10h   |            |            |            |
-| Backend API   |      15h   | ...        |            |            |
-| Frontend      |      30h      |            |            |            |
-| Rédaction wiki|       5h     |            |            |            | 
-| **Total**     |   **145h** |**xxxh**    |            |            |
+| Formation     |      10h        |      3h       |            |            |
+| Analyse US    |      5h         |      5h       |            |            |
+| Réunion       |      25h        |      20h      |            |            |
+| Backend       |      30h        |      40h      |            |            |
+| Backend DB    |      10h        |      7h       |            |            |
+| Backend API   |      15h        |      15h      |            |            |
+| Frontend      |      30h        |      20h      |            |            |
+| Rédaction wiki|       5h        |      3h       |            |            | 
+| **Total**     |   **135h**      |   **103h**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
 Dierickx Simon : Je pense que l'investissement du temps était bien partagé et que les efforts ont été correctement répartis. Le travail a bien été effectué par chaque étudiant, toutes les parties ont été rendues à l'heure.
+
+Benjamin Wera : Grosse perte de temps au début du projet car mauvaise compréhension de git et react mais quand on a vraiment commencé à vouloir bien travailler tout ces défauts on très vite été réglé et l'investissement était beaucoup plus logique
 
 
 # Bilans individuels
