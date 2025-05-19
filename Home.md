@@ -1,8 +1,8 @@
-# Dev Web - Groupe [12] - ZikFreak
+# Dev Web - Groupe [12 – ZikFreak
 
 ## Membres du groupe
 
-Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
+Nom | Pseudo Github | US personnels décrit | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 DIERICKX Simon | Mister-DS | https://github.com/users/akbarNz/projects/1?pane=issue&itemId=99663019&issue=akbarNz%7CDev-Web-2024%7C20 | [US 2.3](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-23--r%C3%A9servation-dun-studio--par-simon) 
 WERA Benjamin | benjosephec | https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera | [Lien US] 
@@ -18,14 +18,14 @@ Le client est un artiste/propriétaire de studio qui désir rendre la location d
 
 ## Technologies choisies
 
-* Backend : Pour le Backend nous avons choisi de prendre _node.js_, _Express_, _Postgre_
+* Backend : Pour le Backend, nous avons choisi de prendre _node.js_, _Express_, _Postgre_
   **Node.js : On a décidé de prendre node.js car il est très réputé pour gérer la communication entre la base de données et le serveur, et nous permet également de pouvoir faire tourner un petit serveur en local afin de pouvoir voir si nos différentes requêtes sont exploitables ou non. 
-  **Express : Express qui est un complément de node.js, on à choisi de l'utiliser car comme fetch, il est facile d'utilisation et de compréhension, la mise en place de route qui nous permettent de communiquer avec _postgre_ est facile et rapide à mettre en oeuvre.
-  **Postgre : au début un peu dubitatif, mais au final un base de données complête et facile d'accès et de compréhension, on a choisi cette base de donnée afin d'apprendre de nouvelles interfaces nous permettant de gérer les données de nos applications. De plus, en gestion de données sql peu d'interface était disponible.
+  **Express : Express qui est un complément de node.js, on a choisi de l'utiliser, car comme fetch, il est facile d'utilisation et de compréhension, la mise en place de route qui nous permettent de communiquer avec _postgre_ est facile et rapide à mettre en œuvre.
+  **Postgre : au début un peu dubitatif, mais au final une base de données complète et simple d'accès et de compréhension, on a choisi cette base de donnée afin d'apprendre de nouvelles interfaces nous permettant de gérer les données de nos applications. De plus, en gestion de données sql peu d'interface était disponible.
 
 
-* Frontend : Pour le Frontend nous avons choisi d'utiliser _React.js_
-  **React.js : Très connu dans le monde du développment, le react propose une large gamme de composant qui permette de faire une application propre. On a hésiter avec angular, mais en entendant que le react était plus modulable, on à donc décider de partir sur celui-ci. De plus, le react est plus léger et simple de compréhension qu'angular à en croire les dires sur les différents forum.
+* Frontend : Pour le Frontend, nous avons choisi d'utiliser _React.js_
+  **React.js** : Très connu dans le monde du développement, le react propose une large gamme de composant qui permette de faire une application propre. On a hésité avec angular, mais en entendant que le react était plus modulable, on a donc décidé de partir sur celui-ci. De plus, le react est plus léger et simple de compréhension qu'angular à en croire les dires sur les différents forums.
 
 * ... 
 
