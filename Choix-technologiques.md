@@ -12,7 +12,7 @@
 
 ## 1.1 Justification du choix 
 
-Node.js (environnement d’exécution JavaScript)
+### Node.js
 **Pourquoi Node.js ?**
 
 Node.js est un environnement d’exécution qui permet d’exécuter du JavaScript sur un serveur.
@@ -36,6 +36,24 @@ Node.js est un environnement d’exécution qui permet d’exécuter du JavaScri
 Sources : 
 - https://seclgroup.com/companies-use-node-js/
 - https://moodle.ephec.be/mod/folder/view.php?id=620226
+
+### Express
+**Pourquoi Express ?**
+Express est un framework node.js léger qui permet de construire des APIs REST de manière rapide et claire.
+
+ Alternatives :
+
+- NestJS : Plus compliqué à prendre en main et vu l'entièreté de nouvelle technologies utilisé nous avons pris la décisions de partir sur le framework le plus simple et performant
+
+ Avantages spécifiques :
+
+- Très facile d'utilisation.
+
+- Très performant.
+
+Source : 
+- https://expressjs.com/fr/
+- https://www.codeur.com/blog/nodejs-framework/
 
 # 2. Backend : base de données
 
