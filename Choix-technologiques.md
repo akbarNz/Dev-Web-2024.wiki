@@ -6,14 +6,36 @@
 
 # 1. Backend
 
--PostgreSql
-
 -Node.js
 
 -Express
 
 ## 1.1 Justification du choix 
 
+Node.js (environnement d’exécution JavaScript)
+**Pourquoi Node.js ?**
+
+Node.js est un environnement d’exécution qui permet d’exécuter du JavaScript sur un serveur.
+
+ Comparaison avec d’autres environnements :
+- Django (Python) : framework complet mais plus monolithique, moins orienté API-first.
+
+- Spring Boot (Java) : très robuste mais plus lourd et long à mettre en place pour des projets de taille moyenne.
+
+- Ruby on Rails : rapide mais moins populaire aujourd’hui et moins orienté JS.
+
+  Avantages spécifiques :
+- Uniformité du langage avec les technologies frontend.
+
+- Fonctionne de manière asynchrone donc si une requête est plus longue que prévue d'autres requêtes pourront quand même être effectuées en utilisant toujours q'un seul thread.
+
+- Gère efficacement un volume élevé de requêtes.
+
+- Utilisé par des plateformes comparables (Uber par exemple).
+
+Sources : 
+- https://seclgroup.com/companies-use-node-js/
+- https://moodle.ephec.be/mod/folder/view.php?id=620226
 
 # 2. Backend : base de données
 
@@ -37,7 +59,7 @@ PostgreSQL est un SGBD puissant et parfaitement adapté à notre projet car est 
 
  Comparaison avec des alternatives : 
 
-MongoDB (NoSQL) : Mauvais choix pour notre projet car ici la relation entre entités est centrale, donc PostgreSQL est plus cohérent.
+- MongoDB (NoSQL) : Mauvais choix pour notre projet car ici la relation entre entités est centrale, donc PostgreSQL est plus cohérent.
 
   Avantages spécifiques :
 - Support des transactions ACID, essentiel pour gérer les réservations sans erreurs.
