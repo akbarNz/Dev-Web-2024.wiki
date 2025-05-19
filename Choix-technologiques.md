@@ -13,7 +13,7 @@
 ## 1.1 Justification du choix 
 
 ### 1. PostgreSQL (SGBD relationnel)
-# Pourquoi PostgreSQL ?
+ Pourquoi PostgreSQL ?
 PostgreSQL est un SGBD puissant et parfaitement adapté à notre projet car est un type de base de données relationnel qui correspond parfaitement à notre besoin d'avoir des tables liés entre elle telle que les tables :
 
 - studios,
