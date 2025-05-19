@@ -3,11 +3,9 @@ _[La vidéo doit être déposée dans votre canal d'équipe Teams]_
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Nous pensons que dans l'ensemble, tout le projet a été finalisé correctement, forcément de nombreux problèmes, on surgit, mais nous avons su les contourner et produire ce superbe site qui vous permet donc de vous inscrire ou de vous connecter en tant qu'artiste ou propriétaire et selon votre rôle de réaliser différentes actions telles que réserver un studio (artiste), voir votre historique (artiste), ajouter aux favoris (artiste), enregistrer un studio (propriétaire), etc..
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
-
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+Nous avons changé l'architecture de notre projet, au tout début, nous n'avions pas du tout une bonne structure d'application en react. Par la suite, nous avons revu l'entièreté du projet afin d'avoir plus de facilité pour le déployé sur le vps. Nous avons également changé la structure de notre base de donnée sous les conseils de monsieur Faulkner dans le but de rajouter les tables clients et propriétaire et ne pas avoir que la table utilisateur.
 
 # 2. Points forts du projet
 
@@ -35,22 +33,22 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Temps consacré au projet 
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
+| Type de tâche | Dierickx Simon  | Wera Benjamin | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
-| ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+| Formation     |      10h   |            |            |            |
+| Analyse US    |      5h   |            |            |            |
+| Réunion       |      25h   |            |            |            |
+| Backend       |      45h   |            |            |            |
+| Backend DB    |      10h   |            |            |            |
+| Backend API   |      15h   | ...        |            |            |
+| Frontend      |      30h      |            |            |            |
+| Rédaction wiki|       5h     |            |            |            | 
+| **Total**     |   **145h** |**xxxh**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
+
+Dierickx Simon : Je pense que l'investissement du temps était bien partagé et que les efforts ont été correctement répartis. Le travail a bien été effectué par chaque étudiant, toutes les parties ont été rendues à l'heure.
 
 
 # Bilans individuels
