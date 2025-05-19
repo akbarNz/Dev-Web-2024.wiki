@@ -12,7 +12,7 @@
 
 ## 1.1 Justification du choix 
 
-1. PostgreSQL (SGBD relationnel)
+### 1. PostgreSQL (SGBD relationnel)
 # Pourquoi PostgreSQL ?
 PostgreSQL est un SGBD puissant et parfaitement adapté à notre projet car est un type de base de données relationnel qui correspond parfaitement à notre besoin d'avoir des tables liés entre elle telle que les tables :
 
@@ -24,11 +24,11 @@ PostgreSQL est un SGBD puissant et parfaitement adapté à notre projet car est 
 
 - favoris, etc.
 
-# Comparaison avec des alternatives : 
+ Comparaison avec des alternatives : 
 
 MongoDB (NoSQL) : Mauvais choix pour notre projet car ici la relation entre entités est centrale, donc PostgreSQL est plus cohérent.
 
-# Avantages spécifiques :
+  Avantages spécifiques :
 - Support des transactions ACID, essentiel pour gérer les réservations sans erreurs.
 
 - Possibilité de disposer de ‘vues' (tables virtuelles résultantes d'une requête SQL de type SELECT...).
