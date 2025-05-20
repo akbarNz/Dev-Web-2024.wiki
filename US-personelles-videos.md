@@ -18,3 +18,5 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+Dierickx Simon : https://youtu.be/gelQ8Ii4QFA
