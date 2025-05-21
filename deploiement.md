@@ -78,3 +78,15 @@ et vous aurez ce bel aperçu :
 Cela n'a pas été mis en place
 
 ## 3. Déploiement temporaire sur Render
+
+Avant de déployer sur le VPS, nous avons rencontré quelques difficultés à faire fonctionner notre application. Dans le cas où nous ne serions pas capables de la faire fonctionner sur le VPS, nous avons donc décidé de la déployer sur une plateforme tierce, en l’occurrence Render, où il est possible de déployer à la fois la base de données, le site web et l’API.
+Pour cela, il suffisait de lier notre repository GitHub et de spécifier quel dossier nous souhaitions déployer : le dossier backend pour l’API, et le dossier frontend pour le site web (l’adresse de l’API étant bien sûr cachée dans un fichier .env, que l’on peut définir directement sur la plateforme).
+
+![image](https://github.com/user-attachments/assets/86188aa6-2a28-42c2-99b5-582ae7d8f2e8)
+
+![image](https://github.com/user-attachments/assets/e4412d9b-1a17-411e-9b12-6d82c4ac63ad)
+
+La base de données fonctionnait un peu différemment. Nous utilisions une connexion SSH pour y accéder depuis notre application PgAdmin en local, ce qui nous permettait de créer les tables. Par la suite, l’API utilise cette même connexion SSH pour communiquer avec la base de données.
+Le lien vers la base est bien entendu stocké dans un fichier .env, qui n’est pas partagé publiquement sur GitHub, mais que l’on peut configurer directement sur la plateforme Render.
+
+![image](https://github.com/user-attachments/assets/8dc0f644-d60a-4062-926a-acccca8b6549)
