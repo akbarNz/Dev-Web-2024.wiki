@@ -9,7 +9,6 @@
 + Le groupe explique dans le wiki l'automatisation (CI/CD) qui aurait été mis en place.
 ```
 ## 1. Choix du serveur d'hébergement
-## 2. Choix du serveur d'hébergement
 
 Pour le déploiement, nous avons décidé de le faire sur le vps fournit par l'éphec. Pour ce faire, nous avons donc mis en place notre architecture de fichier comme ceci : 
 
@@ -74,6 +73,8 @@ et vous aurez ce bel aperçu :
 
 
 
-## 4. Automatisation (CI/CD)
+## 2. Automatisation (CI/CD)
 
 Cela n'a pas été mis en place
+
+## 3. Déploiement temporaire sur Render
