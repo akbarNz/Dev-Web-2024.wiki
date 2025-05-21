@@ -76,4 +76,4 @@ et vous aurez ce bel aperçu :
 
 ## 4. Automatisation (CI/CD)
 
-
+Cela n'a pas été mis en place
