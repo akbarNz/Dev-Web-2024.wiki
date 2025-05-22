@@ -1,11 +1,12 @@
-# Résumé coaching 2a
+
+# 📝 Résumé coaching 2a
 
 ```diff
 + Dans le wiki, le contexte du projet est présenté : présentation du client, son domaine d'activité, son métier,…
 + Dans le wiki, le besoin du client est bien décrit
 + L'objectif / la valeur ajoutée du projet pour le client est correctement identifiée dans le wiki. L'intérêt de ce projet est mis en avant.
 + Il est expliqué également comment il se débrouille actuellement.
-+ Les alternatives existantes sont présentées  et comparées. 
++ Les alternatives existantes sont présentées et comparées.
 + Les contraintes sont listées dans le wiki
 
 + Des contacts réguliers ont été pris avec le client.
@@ -13,57 +14,101 @@
 + Le client a testé le site et donné son feedback, qui a été pris en compte.
 ```
 
-# 1. Description du Client
+---
 
- 
-## 1.1 Présentation du client 
-Le client est un artiste/propriétaire de studio qui désir rendre la location de studio d'enregistrement beaucoup plus simple. 
-Son objectif est de permettre aux artistes de pouvoir trouver un studio et le louer dans n'importe quel ville et aux particuliers ayant un ou plusieurs studios de pouvoir les louer plus aisément en laissant la gestion des locations complètement au site web.
+# 1. 🧑‍💼 Description du Client
+
+## 1.1 Présentation du client  
+Le client est un artiste/propriétaire de studio souhaitant simplifier la location de studios d'enregistrement.  
+L'objectif est de permettre aux artistes de louer un studio dans n’importe quelle ville, et aux propriétaires de studios de gérer les locations plus facilement via une plateforme automatisée.
 
 ## 1.2 Contacts avec le client
 
-### 1.2.1 Organisation des interactions avec le client
-Reunion hebdomadaire 
-### 1.2.2 Compte-rendu de tous les contacts avec le client
- 
-_[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sous quelque forme que ce soit]_
+### 1.2.1 Organisation des interactions  
+- Réunion hebdomadaire
 
+### 1.2.2 Compte-rendu des échanges
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-|  16-02-25    |le projet dans sa globalité                       | très positif de la proposition                   |
-|              |                       |                    |
-|              |                       |                    |
+| Date       | Éléments discutés             | Feedback du client               |
+|------------|-------------------------------|----------------------------------|
+| 16-02-25   | Présentation globale du projet | Très positif vis-à-vis de l'idée |
+|            |                               |                                  |
+|            |                               |                                  |
 
+---
 
-# 2. Description du Projet
+# 2. 🛠️ Description du Projet
 
-## 2.1 Contexte
+## 2.1 Contexte  
+Projet réalisé dans le cadre du cours de Développement Web.  
+Le client est fictif mais basé sur un profil réaliste (artiste/propriétaire de studio).  
+Il répond à un besoin perçu : les solutions actuelles sont souvent inadaptées ou trop complexes pour les indépendants.
 
-## 2.2. Description du besoin 
+## 2.2 Description du besoin  
+Le client utilise actuellement une page Facebook pour gérer les réservations, ce qui pose de nombreux problèmes (modifications, annulations, paiements).  
+Il souhaite une plateforme centralisée, professionnelle et automatisée.
 
-Le client a besoin de rendre plus simple la reservation de studio de musique. Pour l'instant le client utilise une page Facebook c'est qui n'est plus idéal pour les scheduling des sessions de studios par les artistes la gestion des modifications, annulations et paiement est difficile.  
+Objectifs :
+- Trouver des studios par ville
+- Réserver en ligne
+- Gérer les créneaux et paiements
+- Suivi de location
+- Gestion simplifiée pour les propriétaires
 
-## 2.3. Solution imaginée avec le client 
+## 2.3 Solution imaginée avec le client  
+👉 [Maquette Figma du site](https://www.figma.com/proto/eDBNE8waYiVBlY7ilOUPPNns/ZikFreak-Mockup?node-id=12-7&t=Ft2Vl9UY1k4sAmeB-1)
 
-[maquette du site web](https://www.figma.com/proto/eDBNE8waYiVBlY7ilOUPPNns/ZikFreak-Mockup?node-id=12-7&t=Ft2Vl9UY1k4sAmeB-1)
+## 2.4 Objectif / valeur ajoutée pour le client  
+- Plateforme de mise en relation entre artistes et propriétaires  
+- Automatisation du processus de location  
+- Accessibilité géographique élargie
 
-## 2.4. Objectif / valeur ajoutée du projet pour le client 
-Notre mission est developer un site web permettant aux propriétaires de studios de mettre en location leurs studios et de d'automatiser la gestion de location par le site web et aux artistes de pouvoir louer les studios plus aisément peut importe où ils se trouvent.
+## 2.5 Contraintes
 
-## 2.5. Contraintes 
+**Techniques :**
+- Responsive (desktop & mobile)
+- Front-end : React
+- Base de données : PostgreSQL
+- Authentification sécurisée avec rôles
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+**Client :**
+- Interface simple et intuitive
+- En français
+- Design professionnel
 
-## 2.6. Alternatives existantes
- 
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+**Planning :**
+- Livraison en fin de quadrimestre
+- Wiki, démo et documentation requis
 
-## 2.7. Objectifs long terme de ce projet 
+**Budget :**
+- Aucun coût (techno open source uniquement)
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+## 2.6 Alternatives existantes
 
-## 2.8. Présentation des principes de conception UI et du Design
+**Plateformes similaires :**  
+- Studiomatic, Airbnb Studio, SoundBetter
 
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
+**Limites observées :**
+- Principalement pour les grandes villes
+- En anglais
+- Peu d’automatisation complète
+- Interfaces complexes
 
+**Valeur ajoutée de notre solution :**
+- Adaptée au marché local
+- Interface simple
+- Réservation totalement automatisée
+
+## 2.7 Objectifs à long terme
+
+- **Autonomie** : gestion complète via le site  
+- **Évolutivité** : messagerie, avis, promotions  
+- **Maintenance** : code propre et documenté  
+- **Ouverture** : extension à d’autres pays/langues  
+- **Économie** : suppression des frais de plateformes tierces
+
+## 2.8 Présentation des principes de conception UI et du Design
+
+L’interface suit les principes d’ergonomie vus au cours : simplicité, cohérence, retour clair, prévention des erreurs et navigation intuitive.  
+Elle est sobre, responsive, en français, avec une palette neutre et une couleur d’accent. Typographie moderne, lisible. Icônes pour aider à la navigation.  
+👉 [Voir la maquette Figma](https://www.figma.com/proto/eDBNE8waYiVBlY7ilOUPPNns/ZikFreak-Mockup?node-id=12-7&t=Ft2Vl9UY1k4sAmeB-1)
