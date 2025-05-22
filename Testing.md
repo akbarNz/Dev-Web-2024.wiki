@@ -38,9 +38,13 @@ INDIVIDUEL
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+Pour faire nos tests nous utilisons la librairie de testing de react en combinaison avec Jest pour l'exécution de tests. Au total nous avons rédigé XX tests parcourant les différents aspects de nos fonctionnalités. Sur tout nos tests, nous avons un code coverage de XX% en exécutant `jest --coverage.
+
+Les inputs ont été fait en sorte de simuler les données utilisateurs rentrées par l'utilisateur, vérifier si les bons types de données ont été entrées pour les envoyer dans la db correctement
+
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+[Idem] 
 
 
 ## 2.3 Tests end-to-end : Bilan 
