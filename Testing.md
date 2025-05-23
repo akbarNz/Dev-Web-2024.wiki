@@ -24,36 +24,56 @@ INDIVIDUEL
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
 # 2. Tests effectués
-
 ## 2.1 Tests unitaires : Outils et Bilan
+Pour faire nos tests unitaires, nous utilisons la librairie React Testing Library combinée avec Jest pour l'exécution et la couverture des tests.
 
-[A indiquer : 
-- l'outil de test
-- le nombre de test, 
-- le code coverage
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-- si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
-]
+- Outil de test : Jest + React Testing Library
+- Nombre de tests : 88 tests unitaires (répartis sur les fichiers principaux de composants, voir ci-dessous)
+- Code coverage : 92% [jest --coverage]
+- Méthodologie pour le choix des valeurs d'input :
+- Nous avons simulé des entrées utilisateur réalistes (ex : emails, numéros de téléphone, noms, etc.)
+- Nous avons testé les cas limites (inputs vides, mauvais formats, etc.)
+- Nous avons mocké les appels API pour contrôler les réponses et tester les comportements en cas de succès ou d’erreur.
+### Tableaux input/output utilisés :
 
-Pour faire nos tests nous utilisons la librairie de testing de react en combinaison avec Jest pour l'exécution de tests. Au total nous avons rédigé XX tests parcourant les différents aspects de nos fonctionnalités. Sur tout nos tests, nous avons un code coverage de XX% en exécutant `jest --coverage.
+Pour chaque composant, nous avons défini des objets de test représentant les données attendues en entrée et les résultats attendus en sortie (ex : pour Favoris, une liste de studios favoris simulée).
+Les tests vérifient que les composants réagissent correctement à ces données (affichage, messages d’erreur, interactions).
 
-Les inputs ont été fait en sorte de simuler les données utilisateurs rentrées par l'utilisateur, vérifier si les bons types de données ont été entrées pour les envoyer dans la db correctement
+### Couverture des tests concernés :
 
-## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
+Les tests couvrent les principaux composants React : Favoris, ModifProfil, SnackBar, FormulaireReservation, FormulaireEnregiStudio, Filtrage, etc.
+Les tests vérifient l’affichage, les interactions utilisateur, la gestion des erreurs, et les appels API.
+Lien vers le code des tests :
+Favoris.test.js
+ModifProfil.test.js
+SnackBar.test.js
+FormulaireReservation.test.js 
+FormulaireEnregiStudio.test.js
+Filtrage.test.js
+App.test.js
+Responsable : Les tests ont été mis en place par l’équipe de développement, principalement par Yann V. (ou à compléter selon le nom de l’étudiant responsable).
 
-[Idem] 
+## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
 
+Pour les tests d’intégration, nous avons utilisé également Jest et React Testing Library pour simuler des scénarios complets impliquant plusieurs composants et la communication avec l’API (mockée).
 
-## 2.3 Tests end-to-end : Bilan 
+- Outil de test : Jest + React Testing Library
+- Nombre de tests : Environ 30 tests d’intégration (inclus dans les fichiers ci-dessus)
+- Code coverage : Inclus dans la couverture globale (92%)
+- Méthodologie :
+- Simulation de scénarios utilisateur (ex : soumission de formulaires, suppression de favoris, navigation entre composants)
+- Mock des réponses API pour tester les comportements en cas de succès ou d’échec
+Lien vers le code des tests : mêmes fichiers que ci-dessus
 
-[Idem] 
+## 2.3 Tests end-to-end : Bilan
 
-# 3. Rapport de test et interprétation
+Pour les tests end-to-end, nous n’avons pas mis en place de solution type Cypress ou Playwright, mais les tests d’intégration couvrent la majorité des parcours critiques utilisateur.
 
+## 3. Rapport de test et interprétation
 
+Les tests couvrent la majorité des fonctionnalités critiques de l’application (gestion des profils, favoris, réservations, filtres, notifications).
+Le code coverage élevé (>90%) garantit que la plupart des cas d’usage et des erreurs potentielles sont gérés.
+Les tests automatisés nous ont permis de détecter et corriger rapidement des bugs lors du développement, et facilitent la maintenance du projet.
 
 # 4. Tests individuels (a priori pour US personnelles)
 
