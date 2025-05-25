@@ -19,5 +19,5 @@ Elle doit contenir dans cet ordre :
 
 # 1. Liens vers les vidéos personnelles
 
-Dierickx Simon : https://youtu.be/gelQ8Ii4QFA
+Dierickx Simon : https://youtu.be/90GIH4CXHls
 Gheysens Théo : https://www.youtube.com/watch?v=-J0_gCrHLrs
