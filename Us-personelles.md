@@ -29,11 +29,13 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 
 # 1. Liste des US personnelles par étudiant avec les liens pour y accéder
 
-[US 2.1 personnel : Akbar Nzeyimana](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-21--recherche-de-studios-par-localisation-sur-carte-interactive--par-akbar-nzeyimana)
+[US 2.1 personnelle : Akbar Nzeyimana](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-21--recherche-de-studios-par-localisation-sur-carte-interactive--par-akbar-nzeyimana)
 
-[US 2.2 personnel : Benjamin Wera](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera)
+[US 2.2 personnelle : Benjamin Wera](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera)
 
-[US 2.3 personnel : Simon Dierickx](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-23--r%C3%A9servation-dun-studio--par-simon)
+[US 2.3 personnelle : Simon Dierickx](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-23--r%C3%A9servation-dun-studio--par-simon)
+
+[US 3.1 personnelle : Yann Vandermeulen](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-31--modification-du-profil-artiste--par-yann-vandermeulen)
 
 
 
