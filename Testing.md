@@ -77,13 +77,34 @@ Les tests automatisés nous ont permis de détecter et corriger rapidement des b
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Dierickx Simon
 
-_[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+J'ai testé différents fichiers tels que : 
+- FormulaireEnregiStudio.test.js
+- FormulaireReservation.test.js 
 
-_[Lien vers le code de test produit par l'étudiant]_
+**FormulaireEnregiStudio.test.js** 
+J'ai effectué 15 tests pour ce fichier : 
 
-_[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+- Authentification et autorisation : Vérification des différents types d'utilisateurs (JWT, legacy, non-connectés)
+- Rendu conditionnel : Affichage correct selon l'état d'authentification
+- Manipulation du formulaire : Saisie et validation des champs
+- Intégration API : Soumission des données et gestion des erreurs
+- Gestion des états : Chargement des villes, formatage des données
+- Logique métier : Conversion des types, formatage des équipements
+
+**FormulaireReservation.test.js** 
+J'ai effectué 9 tests pour ce fichier : 
+
+- Contrôle d'accès : Restriction aux utilisateurs artistes
+- États de chargement : Spinners et feedback utilisateur
+- Workflow complet : De la sélection à la réservation
+- Gestion d'erreurs : Scénarios d'échec et recovery
+- UX/UI : Désactivation des boutons, réinitialisation
+
+Pour la vue d'ensemble, j'ai réalisé 21 tests sur 2 fichiers 
+
+
 
 ## 4.2 Etudiant 2
 
