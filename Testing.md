@@ -104,6 +104,18 @@ J'ai effectué 9 tests pour ce fichier :
 
 Pour la vue d'ensemble, j'ai réalisé 21 tests sur 2 fichiers 
 
+| Test Input/Action                  | Trigger                            | Output Attendu                              | Assertion                                                                 |
+|-----------------------------------|------------------------------------|---------------------------------------------|---------------------------------------------------------------------------|
+| Utilisateur non connecté          | `localStorage: null`               | Rendu composant avec message d'erreur       | `expect(screen.getByText('Accès non autorisé'))`                          |
+| Utilisateur JWT valide            | `token: 'fake-token', authUser: {type: 'proprio'}` | Formulaire studio affiché        | `expect(screen.getByText('Enregistrer un studio'))`                      |
+| Saisie nom studio                 | `nomInput présent` + `fireEvent.change(nomInput, {value: 'Studio Test'})` | State mis à jour | `expect(mockSetEnregistrement).toHaveBeenCalled()`                       |
+| Soumission formulaire complet     | `Tous champs remplis` + `fireEvent.click(submitButton)` | API appelée                       | `expect(global.fetch).toHaveBeenCalledWith('/api/studio/enregistrer')`  |
+| Erreur API soumission            | `Mock API erreur` + `fireEvent.click(submitButton)` | Pas de redirection                | `expect(mockOnBack).not.toHaveBeenCalled()`                              |
+| Formatage équipements             | `equipement: ' Micro , Casque '` + `Soumission formulaire` | Tableau nettoyé                 | `expect(body).toContain('"equipements":["Micro","Casque"]')`             |
+| Chargement initial réservation    | `isLoading: true`                  | Rendu composant avec spinner                | `expect(screen.getByTestId('loading-spinner'))`                          |
+| Soumission réservation            | `Réservation complète` + `fireEvent.click(submitButton)` | 2 appels API (Firebase + DB)     | `expect(global.fetch).toHaveBeenCalledTimes(3)`                          |
+| Bouton désactivé pendant soumission | `Soumission en cours` + `Clic pendant fetch` | Bouton grisé                    | `expect(submitButton).toBeDisabled()`                                    |
+| Réinitialisation après succès     | `Soumission réussie` + `Réponse API positive` | Formulaires vides              | `setReservation appelé avec valeurs par défaut`                          |
 
 
 ## 4.2 Etudiant 2
