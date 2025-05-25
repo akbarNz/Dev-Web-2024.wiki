@@ -118,7 +118,39 @@ Pour la vue d'ensemble, j'ai réalisé 21 tests sur 2 fichiers
 | Réinitialisation après succès     | `Soumission réussie` + `Réponse API positive` | Formulaires vides              | `setReservation appelé avec valeurs par défaut`                          |
 
 
-## 4.2 Etudiant 2
+## 4.2 Yann Vandermeulen
+
+Pour la page de modification de profil [ModifProfil.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/ModifProfil.js), j'ai mis en place une série complète de tests unitaires et d'intégration avec React Testing Library et Jest.
+J'ai cherché à couvrir à la fois les cas d'usage principaux (chargement, édition, soumission du formulaire) et les cas d'erreur (échec de requête, absence d'utilisateur, erreurs d'upload Cloudinary).
+
+Ce qui est testé : 
+- Chargement du profil pour différents types d'utilisateurs (client/artiste, proprio/propriétaire, legacy/JWT).
+- Affichage conditionnel selon la présence ou non d'une photo de profil.
+- Modification des champs (nom, email, téléphone) et gestion du format du numéro.
+- Upload et suppression d'image avec Cloudinary (mock).
+- Soumission du formulaire (succès et erreurs).
+- Gestion des erreurs réseau (fetch, upload).
+- Comportement UI (bouton retour, loading, notifications).
+- Compatibilité legacy/JWT (utilisateurs connectés ou non).
+- Ajout et suppression des listeners d'événements.
+- Lien vers le code de test produit
+
+Nombre de tests réalisés
+21 tests ont été réalisés dans [ModifProfil.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/ModifProfil.test.js) couvrant tous les comportements principaux du composant.
+
+Tableau de valeurs input/output (exemples)
+| Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
+|------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
+| Chargement sans utilisateur              | localStorage vide                                              | Affichage "Chargement du profil..."                            |
+| Chargement utilisateur proprio           | localStorage: `{id: 456, type: 'proprietaire'}`               | Affichage "Modifier mon profil (Propriétaire)"                |
+| Modification du nom                      | Saisie "Updated Name"                                          | Champ nom mis à jour                                           |
+| Upload d'une nouvelle photo              | Fichier image sélectionné                                      | Aperçu affiché, appel `Axios.post`                             |
+| Soumission formulaire succès             | Click "Enregistrer" avec données valides                       | Snackbar succès, `fetch PUT` appelé                            |
+| Erreur lors de l'upload Cloudinary       | `Axios.post` échoue                                            | Snackbar erreur affiché                                        |
+| Suppression ancienne image Cloudinary    | Nouvelle image uploadée, ancienne présente                     | `fetch POST /api/cloudinary/delete` appelé                     |
+| Formatage numéro sans "+"                | `numéro_telephone: "32123456789"`                             | Champ affiché: "+32123456789"                                  |
+| Bouton retour                            | Click sur "Retour"                                             | Fonction `onBack` appelée                                      |
+
 
 ## 4.3 Etudiant 3
 
