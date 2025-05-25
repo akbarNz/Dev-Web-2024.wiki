@@ -20,4 +20,7 @@ Elle doit contenir dans cet ordre :
 # 1. Liens vers les vidéos personnelles
 
 Dierickx Simon : https://youtu.be/90GIH4CXHls
+
 Gheysens Théo : https://www.youtube.com/watch?v=-J0_gCrHLrs
+
+Yann Vandermeulen : https://youtu.be/7O4kiXHMaQs
