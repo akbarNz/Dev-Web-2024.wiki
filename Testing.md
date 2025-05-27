@@ -152,7 +152,55 @@ Tableau de valeurs input/output (exemples)
 | Bouton retour                            | Click sur "Retour"                                             | Fonction `onBack` appelée                                      |
 
 
-## 4.3 Etudiant 3
+## 4.3 Benjamin Wera
+
+Pour la partie de filtrage [FilterForm.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/Filtrage.js), j’ai mis en place une série complète de tests unitaires et d’intégration avec React Testing Library et Jest.
+L’objectif a été de tester à la fois les cas d’usage principaux (chargement initial, interaction avec les filtres, affichage conditionnel) et les cas d’erreur (échec de requête fetch, absence d’interaction).
+
+Ce qui est testé :
+* Chargement initial des bornes de prix (prix_min, prix_max) et des équipements.
+
+* Affichage dynamique des équipements récupérés via API.
+
+* Interaction avec le slider de prix (simulation de mouvement et mise à jour des filtres).
+
+* Sélection de la note minimale via champ rating.
+
+* Sélection et désélection des équipements via checkbox.
+
+* Affichage et comportement du Dialog (ouverture, contenu, fermeture).
+
+* Sécurité : fonctionnement correct même sans interaction utilisateur.
+
+* Gestion des erreurs réseau (échec de fetch).
+
+* Snapshot du rendu initial du composant pour détecter toute régression.
+
+* Lien vers le code de test produit
+
+Nombre de tests réalisés
+16 tests ont été réalisés dans [FilterForm.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/FilterForm.test.js), couvrant tous les comportements principaux du composant de filtrage.
+
+Tableau de valeurs input/output
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Cas testé | Input (état initial / action) | Output attendu (résultat)
+-- | -- | --
+Chargement initial | fetch retourne prix_min = 10, prix_max = 100 | Affichage des bornes "10 €" et "100 €", fetch appelé 2 fois
+Sélection d’un équipement | Clic sur checkbox "WiFi" | setFilters appelé avec selectedEquipements: ['WiFi']
+Désélection d’un équipement | Double clic sur "WiFi" | setFilters appelé avec selectedEquipements: []
+Changement de plage de prix | Clic sur le slider (testID multi-slider) | setFilters appelé avec prixMin: 20, prixMax: 80
+Sélection d’une note | change valeur rating à 4 | setFilters appelé avec noteMin: 4
+Équipements dynamiques | fetch retourne [WiFi, Climatisation] | 2 checkboxes générés dynamiquement
+Erreur lors du fetch | fetch simulé avec throw Error | Aucun crash, fetch toujours appelé 2 fois
+Dialog équipements | Rendu du composant et clic sur ouverture Dialog | Titre et description du Dialog visibles
+Comportement UI sans interaction | Aucun clic utilisateur | Le composant se charge sans plantage
+Snapshot rendu initial | render() sur FilterForm | Snapshot du DOM identique au rendu attendu
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ## 4.4 Etudiant 4
 
