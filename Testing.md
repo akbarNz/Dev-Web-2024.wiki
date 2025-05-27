@@ -185,14 +185,11 @@ Tableau de valeurs input/output
 | Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
 |------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
 | Chargement initial              | fetch retourne prix_min = 10, prix_max = 100                                              | Affichage des bornes "10 €" et "100 €", fetch appelé 2 fois                            |
-| Sélection d’un équipement                |
-| Modification du nom                      | Saisie "Updated Name"                                          | Champ nom mis à jour                                           |
-| Upload d'une nouvelle photo              | Fichier image sélectionné                                      | Aperçu affiché, appel `Axios.post`                             |
-| Soumission formulaire succès             | Click "Enregistrer" avec données valides                       | Snackbar succès, `fetch PUT` appelé                            |
-| Erreur lors de l'upload Cloudinary       | `Axios.post` échoue                                            | Snackbar erreur affiché                                        |
-| Suppression ancienne image Cloudinary    | Nouvelle image uploadée, ancienne présente                     | `fetch POST /api/cloudinary/delete` appelé                     |
-| Formatage numéro sans "+"                | `numéro_telephone: "32123456789"`                             | Champ affiché: "+32123456789"                                  |
-| Bouton retour                            | Click sur "Retour"                                             | Fonction `onBack` appelée                                      |
+| Sélection d’un équipement                | Clic sur checkbox "WiFi"                                       | setFilters appelé avec selectedEquipements: ['WiFi']
+| Désélection d’un équipement                     | Double clic sur "WiFi"                                          | setFilters appelé avec selectedEquipements: []                                           |
+| Changement de plage de prix              | Clic sur le slider (testID multi-slider)                                      | setFilters appelé avec prixMin: 20, prixMax: 80                             |
+| Sélection d’une note             | change valeur rating à 4                       | setFilters appelé avec noteMin: 4                            |
+|   Équipements dynamiques     | fetch retourne [WiFi, Climatisation]                                            | 2 checkboxes générés dynamiquement                                        |                                    |
 
 
 ## 4.4 Etudiant 4
