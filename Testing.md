@@ -185,7 +185,7 @@ Tableau de valeurs input/output
 | Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
 |------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
 | Chargement initial              | fetch retourne prix_min = 10, prix_max = 100                                              | Affichage des bornes "10 €" et "100 €", fetch appelé 2 fois                            |
-| Chargement utilisateur proprio           | localStorage: `{id: 456, type: 'proprietaire'}`               | Affichage "Modifier mon profil (Propriétaire)"                |
+| Sélection d’un équipement                |
 | Modification du nom                      | Saisie "Updated Name"                                          | Champ nom mis à jour                                           |
 | Upload d'une nouvelle photo              | Fichier image sélectionné                                      | Aperçu affiché, appel `Axios.post`                             |
 | Soumission formulaire succès             | Click "Enregistrer" avec données valides                       | Snackbar succès, `fetch PUT` appelé                            |
