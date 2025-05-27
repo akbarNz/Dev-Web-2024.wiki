@@ -29,7 +29,7 @@ Pour faire nos tests unitaires, nous utilisons la librairie React Testing Librar
 
 - Outil de test : Jest + React Testing Library
 - Nombre de tests : 88 tests unitaires (répartis sur les fichiers principaux de composants, voir ci-dessous)
-- Code coverage : 92% [jest --coverage]
+- Code coverage : 75% 
 - Méthodologie pour le choix des valeurs d'input :
 - Nous avons simulé des entrées utilisateur réalistes (ex : emails, numéros de téléphone, noms, etc.)
 - Nous avons testé les cas limites (inputs vides, mauvais formats, etc.)
@@ -44,13 +44,13 @@ Les tests vérifient que les composants réagissent correctement à ces données
 Les tests couvrent les principaux composants React : Favoris, ModifProfil, SnackBar, FormulaireReservation, FormulaireEnregiStudio, Filtrage, etc.
 Les tests vérifient l’affichage, les interactions utilisateur, la gestion des erreurs, et les appels API.
 Lien vers le code des tests :
-Favoris.test.js
-ModifProfil.test.js
-SnackBar.test.js
-FormulaireReservation.test.js 
-FormulaireEnregiStudio.test.js
-Filtrage.test.js
-App.test.js
+[Favoris.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/Favoris.test.js);
+[ModifProfil.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/ModifProfil.test.js);
+[SnackBar.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/SnackBar.test.js);
+[FormulaireReservation.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/FormulaireReservation.test.js);
+[FormulaireEnregiStudio.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/FormulaireEnregiStudio.test.js);
+[Filtrage.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/Filtrage.test.js);
+[App.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/App.test.js);
 Responsable : Les tests ont été mis en place par l’équipe de développement, principalement par Yann V. (ou à compléter selon le nom de l’étudiant responsable).
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan
@@ -59,7 +59,7 @@ Pour les tests d’intégration, nous avons utilisé également Jest et React Te
 
 - Outil de test : Jest + React Testing Library
 - Nombre de tests : Environ 30 tests d’intégration (inclus dans les fichiers ci-dessus)
-- Code coverage : Inclus dans la couverture globale (92%)
+- Code coverage : Inclus dans la couverture globale (75%)
 - Méthodologie :
 - Simulation de scénarios utilisateur (ex : soumission de formulaires, suppression de favoris, navigation entre composants)
 - Mock des réponses API pour tester les comportements en cas de succès ou d’échec
@@ -72,7 +72,7 @@ Pour les tests end-to-end, nous n’avons pas mis en place de solution type Cypr
 ## 3. Rapport de test et interprétation
 
 Les tests couvrent la majorité des fonctionnalités critiques de l’application (gestion des profils, favoris, réservations, filtres, notifications).
-Le code coverage élevé (>90%) garantit que la plupart des cas d’usage et des erreurs potentielles sont gérés.
+Le code coverage élevé (>75%) garantit que la plupart des cas d’usage et des erreurs potentielles sont gérés.
 Les tests automatisés nous ont permis de détecter et corriger rapidement des bugs lors du développement, et facilitent la maintenance du projet.
 
 # 4. Tests individuels (a priori pour US personnelles)
