@@ -154,7 +154,7 @@ Tableau de valeurs input/output (exemples)
 
 ## 4.3 Benjamin Wera
 
-Pour la partie de filtrage [FilterForm.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/Filtrage.js), j’ai mis en place une série complète de tests unitaires et d’intégration avec React Testing Library et Jest.
+Pour la partie de filtrage [Filtrage.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/Filtrage.js), j’ai mis en place une série complète de tests unitaires et d’intégration avec React Testing Library et Jest.
 L’objectif a été de tester à la fois les cas d’usage principaux (chargement initial, interaction avec les filtres, affichage conditionnel) et les cas d’erreur (échec de requête fetch, absence d’interaction).
 
 Ce qui est testé :
@@ -179,7 +179,7 @@ Ce qui est testé :
 * Lien vers le code de test produit
 
 Nombre de tests réalisés
-16 tests ont été réalisés dans [FilterForm.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/FilterForm.test.js), couvrant tous les comportements principaux du composant de filtrage.
+16 tests ont été réalisés dans [Filtrage.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/Filtrage.test.js), couvrant tous les comportements principaux du composant de filtrage.
 
 Tableau de valeurs input/output
 | Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
