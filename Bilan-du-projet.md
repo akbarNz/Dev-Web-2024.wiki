@@ -43,8 +43,8 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 | Backend DB    |      10h        |      7h       |            |            |
 | Backend API   |      15h        |      15h      |            |            |
 | Frontend      |      30h        |      20h      |            |            |
-| Rédaction wiki|       5h        |      3h       |            |            | 
-| **Total**     |   **135h**      |   **103h**    |            |            |
+| Rédaction wiki|       5h        |      5h       |            |            | 
+| **Total**     |   **135h**      |   **105h**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
