@@ -182,25 +182,18 @@ Nombre de tests réalisés
 16 tests ont été réalisés dans [FilterForm.test.js](https://github.com/akbarNz/Dev-Web-2024/blob/main/frontend/src/components/FilterForm.test.js), couvrant tous les comportements principaux du composant de filtrage.
 
 Tableau de valeurs input/output
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Cas testé | Input (état initial / action) | Output attendu (résultat)
--- | -- | --
-Chargement initial | fetch retourne prix_min = 10, prix_max = 100 | Affichage des bornes "10 €" et "100 €", fetch appelé 2 fois
-Sélection d’un équipement | Clic sur checkbox "WiFi" | setFilters appelé avec selectedEquipements: ['WiFi']
-Désélection d’un équipement | Double clic sur "WiFi" | setFilters appelé avec selectedEquipements: []
-Changement de plage de prix | Clic sur le slider (testID multi-slider) | setFilters appelé avec prixMin: 20, prixMax: 80
-Sélection d’une note | change valeur rating à 4 | setFilters appelé avec noteMin: 4
-Équipements dynamiques | fetch retourne [WiFi, Climatisation] | 2 checkboxes générés dynamiquement
-Erreur lors du fetch | fetch simulé avec throw Error | Aucun crash, fetch toujours appelé 2 fois
-Dialog équipements | Rendu du composant et clic sur ouverture Dialog | Titre et description du Dialog visibles
-Comportement UI sans interaction | Aucun clic utilisateur | Le composant se charge sans plantage
-Snapshot rendu initial | render() sur FilterForm | Snapshot du DOM identique au rendu attendu
+| Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
+|------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
+| Chargement initial              | fetch retourne prix_min = 10, prix_max = 100                                              | Affichage des bornes "10 €" et "100 €", fetch appelé 2 fois                            |
+| Chargement utilisateur proprio           | localStorage: `{id: 456, type: 'proprietaire'}`               | Affichage "Modifier mon profil (Propriétaire)"                |
+| Modification du nom                      | Saisie "Updated Name"                                          | Champ nom mis à jour                                           |
+| Upload d'une nouvelle photo              | Fichier image sélectionné                                      | Aperçu affiché, appel `Axios.post`                             |
+| Soumission formulaire succès             | Click "Enregistrer" avec données valides                       | Snackbar succès, `fetch PUT` appelé                            |
+| Erreur lors de l'upload Cloudinary       | `Axios.post` échoue                                            | Snackbar erreur affiché                                        |
+| Suppression ancienne image Cloudinary    | Nouvelle image uploadée, ancienne présente                     | `fetch POST /api/cloudinary/delete` appelé                     |
+| Formatage numéro sans "+"                | `numéro_telephone: "32123456789"`                             | Champ affiché: "+32123456789"                                  |
+| Bouton retour                            | Click sur "Retour"                                             | Fonction `onBack` appelée                                      |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ## 4.4 Etudiant 4
 
