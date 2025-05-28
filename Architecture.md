@@ -48,8 +48,9 @@ Les relations entre tables sont établies par des clés étrangères (client_id,
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://github.com/user-attachments/assets/ec21f050-f056-4b1b-a6e5-a282d8ab2bc8)
+![image](https://github.com/user-attachments/assets/b74bf81e-096e-4af3-b292-26897946a898)
+
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
