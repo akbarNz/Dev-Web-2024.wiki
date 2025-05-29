@@ -34,17 +34,17 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 ## Temps consacré au projet 
 
 
-| Type de tâche | Dierickx Simon  | Wera Benjamin | Vandermeulen Yann |  Etudiant 4 |
+| Type de tâche | Dierickx Simon  | Wera Benjamin | Vandermeulen Yann |  Gheysens Théo |
 |---------------|------------|------------|------------|------------|
-| Formation     |      10h        |      3h       |     5h     |            |
-| Analyse US    |      5h         |      5h       |     2h     |            |
-| Réunion       |      25h        |      20h      |     5h     |            |
-| Backend       |      30h        |      40h      |     25h    |            |
-| Backend DB    |      10h        |      7h       |     3h     |            |
-| Backend API   |      15h        |      15h      |     15h    |            |
-| Frontend      |      30h        |      20h      |     10h    |            |
-| Rédaction wiki|       5h        |      5h       |     1h     |            | 
-| **Total**     |   **135h**      |   **105h**    |   **66h**  |            |
+| Formation     |      10h        |      3h       |     5h     |      4h      |
+| Analyse US    |      5h         |      5h       |     2h     |      4h      |
+| Réunion       |      25h        |      20h      |     5h     |      3h      |
+| Backend       |      30h        |      40h      |     25h    |      8h      |
+| Backend DB    |      10h        |      7h       |     3h     |      6h      |
+| Backend API   |      15h        |      15h      |     15h    |      5h      |
+| Frontend      |      30h        |      20h      |     10h    |      10h     |
+| Rédaction wiki|       5h        |      5h       |     1h     |      15h     | 
+| **Total**     |   **135h**      |   **105h**    |   **66h**  |    **55h**   |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
