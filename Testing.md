@@ -192,5 +192,46 @@ Tableau de valeurs input/output
 |   Équipements dynamiques     | fetch retourne [WiFi, Climatisation]                                            | 2 checkboxes générés dynamiquement                                        |                                    |
 
 
-## 4.4 Etudiant 4
+## 4.4 Gheysens Théo
 
+J'ai 2 fichiers de testes, Favoris.test.js et SnackBar.test.js.
+
+Dans Favoris.test.js, je teste :
+-Chargement initial des favoris (appel API, rendu conditionnel).<br>
+-Gestion des erreurs réseau (API qui échoue, absence de données).<br>
+-Suppression d’un studio favori (interactions, confirmation, appel fetch).<br>
+-Affichage des notifications Snackbar en fonction des actions et erreurs.<br>
+-Réactivité aux événements globaux comme userChanged (réactualisation des favoris).<br>
+-Cas sans utilisateur connecté : vérifie que rien n’est affiché et aucune action n’est entreprise.<br>
+-Robustesse : le hook useSnackbar est testé même en dehors de son SnackbarProvider.<br>
+-Snapshot du rendu final pour détecter les régressions UI.<br>
+
+| Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
+|------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
+| Utilisateur connecté, favoris valides    | localStorage + mock fetch (200, studios)                       | Favoris affichés                                               |
+| API retourne erreur 500                  | fetch mocké avec `throw new Error(...)`                        | Snackbar avec message d’erreur affiché                         |
+| Suppression favori                       | click bouton "Supprimer"                                       | fetch DELETE envoyé, favori supprimé, snackbar succès          |
+| Utilisateur déconnecté                   | localStorage: null                                             | Aucun fetch ni affichage déclenché                             |
+| Changement de user (event)               | `dispatchEvent(userChanged)`                                   | fetch relancé, liste mise à jour                               |
+| Hook useSnackbar hors Provider           | Appel direct dans test                                         | Aucun crash, fallback `console.warn` utilisé                   |
+| Suppression favori échoue                | fetch DELETE échoue                                            | Snackbar erreur affiché                                        |
+| Snapshot du composant                    | render avec données simulées                                   | Snapshot correspond au rendu attendu                           |
+
+ 
+Dans SnackBar.test.js, je teste :
+-Affichage des messages de succès et d’erreur via showSnackbar.<br>
+-Fermeture automatique après délai.<br>
+-Fermeture manuelle via le bouton "×".<br>
+-Enchaînement de plusieurs messages.<br>
+-Résilience du hook useSnackbar utilisé hors SnackbarProvider.<br>
+-Vérification du rendu UI (snapshot).<br>
+
+
+| Cas testé                                 | Input (état initial / action)                                  | Output attendu (résultat)                                      |
+|------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
+| Affichage d’un message de succès         | Appel `showSnackbar('Succès', 'success')`                      | Message "Succès" affiché avec couleur verte                    |
+| Affichage d’un message d’erreur          | Appel `showSnackbar('Erreur', 'error')`                        | Message "Erreur" affiché avec couleur rouge                    |
+| Fermeture automatique                    | Snackbar affiché                                               | Snackbar disparaît après le délai (ex: 3000ms)                 |
+| Fermeture manuelle par l’utilisateur     | Clic sur bouton de fermeture (×)                              | Snackbar disparaît immédiatement                               |
+| Affichage de plusieurs messages successifs | Appels successifs à `showSnackbar(...)`                        | Les messages s’affichent l’un après l’autre                    |
+| Résilience hors provider                 | Utilisation du hook `useSnackbar` hors Provider                | Aucun plantage, console.warn affiché                           |
