@@ -54,6 +54,8 @@ Benjamin Wera : Une grosse perte de temps au début du projet car mauvaise compr
 
 Gheysens Théo : Le lancement du projet a été un peu fastidieux, à cause du temps de prise en main des différents outils et le temps de réflexion pour avoir l'idée final du projet. Mais une fois en route le projet avançait significativement de semaine en semaine grâces à la participation de quasiment touts les membres du groupe.
 
+Vandermeulen Yann : Les efforts fournis dans le projet ont plus ou moins bien été répartis, les débuts étaient assez compliqués pour pouvoir prendre toutes les nouvelles technologies et l’utilisation de git en main. Une fois les compétences acquises, l’avancement du projet a été constante et les fonctionnalités arrivaient à une bonne cadence.
+
 # Bilans individuels
 
 _[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
