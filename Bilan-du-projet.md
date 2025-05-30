@@ -36,15 +36,15 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 | Type de tâche | Dierickx Simon  | Wera Benjamin | Vandermeulen Yann |  Gheysens Théo |
 |---------------|------------|------------|------------|------------|
-| Formation     |      10h        |      3h       |     5h     |      4h      |
-| Analyse US    |      5h         |      5h       |     2h     |      4h      |
-| Réunion       |      25h        |      20h      |     5h     |      3h      |
-| Backend       |      30h        |      40h      |     25h    |      8h      |
-| Backend DB    |      10h        |      7h       |     3h     |      6h      |
-| Backend API   |      15h        |      15h      |     15h    |      5h      |
+| Formation     |      10h        |      3h       |     5h     |      10h      |
+| Analyse US    |      5h         |      5h       |     2h     |      2h      |
+| Réunion       |      25h        |      20h      |     5h     |      20h      |
+| Backend       |      30h        |      40h      |     25h    |      10h      |
+| Backend DB    |      10h        |      7h       |     3h     |      2h      |
+| Backend API   |      15h        |      15h      |     15h    |      10h      |
 | Frontend      |      30h        |      20h      |     10h    |      10h     |
-| Rédaction wiki|       5h        |      5h       |     1h     |      15h     | 
-| **Total**     |   **135h**      |   **105h**    |   **66h**  |    **55h**   |
+| Rédaction wiki|       5h        |      5h       |     1h     |      6h     | 
+| **Total**     |   **135h**      |   **105h**    |   **66h**  |    **70h**   |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
@@ -52,6 +52,7 @@ Dierickx Simon : Je pense que l'investissement du temps était bien partagé et 
 
 Benjamin Wera : Une grosse perte de temps au début du projet car mauvaise compréhension de git et react, nous aurions dut faire la formation dés le début du projet plutôt que de comprendre ce que nous faisions à moitié mais quand on a vraiment commencé à vouloir bien travailler tout ces défauts on très vite été réglé et l'investissement était beaucoup plus logique
 
+Gheysens Théo : Le lancement du projet a été un peu fastidieux, à cause du temps de prise en main des différents outils et le temps de réflexion pour avoir l'idée final du projet. Mais une fois en route le projet avançait significativement de semaine en semaine grâces à la participation de quasiment touts les membres du groupe.
 
 # Bilans individuels
 
