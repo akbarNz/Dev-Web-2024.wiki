@@ -259,7 +259,7 @@ Fournir également avant d'implémenter :
 ## **EPIC 3 : Gestion complète du profil artiste et historique interactif des réservations**
 
 ### **User Story 3.1 : Modification du profil artiste**  (par Yann Vandermeulen)
-**En tant qu'artiste**, **je veux pouvoir modifier mon profil (photo, biographie, préférences musicales)**, afin de tenir mes informations personnelles à jour.
+**En tant qu'artiste**, **je veux pouvoir modifier mon profil (nom, photo de profil, adresse mail)**, afin de tenir mes informations personnelles à jour.
 
 - **Scénario 1 (Succès)** :  
   *Étant donné* que je mets à jour mon profil avec des informations valides (format de photo correct, bio renseignée)  
