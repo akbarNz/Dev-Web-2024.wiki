@@ -235,3 +235,77 @@ Dans SnackBar.test.js, je teste :
 | Fermeture manuelle par l’utilisateur     | Clic sur bouton de fermeture (×)                              | Snackbar disparaît immédiatement                               |
 | Affichage de plusieurs messages successifs | Appels successifs à `showSnackbar(...)`                        | Les messages s’affichent l’un après l’autre                    |
 | Résilience hors provider                 | Utilisation du hook `useSnackbar` hors Provider                | Aucun plantage, console.warn affiché                           |
+
+### Test Akbar Nzeyimana
+
+Analyse de la couverture des tests pour les composants du backend, montrant les zones bien couvertes et identifiant les zones nécessitant des améliorations.
+
+## Résumé de la Couverture
+
+| Composant | Couverture % | Statut |
+|-----------|--------------|---------|
+| Routes/API | 100% | ✅ Excellent |
+| Middleware | 96.66% | ✅ Très Bien |
+| Config | 86.66% | ✅ Bien |
+| Models | 56.66% | ⚠️ À Améliorer |
+| Controllers | 40.47% | ❌ Insuffisant |
+
+## Analyse Détaillée de la Couverture
+
+| Fichier | % Instructions | % Branches | % Fonctions | % Lignes | Lignes non couvertes |
+|---------|---------------|------------|-------------|-----------|---------------------|
+| **Tous les fichiers** | 69.28 | 41.02 | 73.91 | 69.78 | - |
+| **config** | 86.66 | 50 | 100 | 86.66 | - |
+| database.js | 83.33 | 50 | 100 | 83.33 | 22-23 |
+| testSetup.js | 88.88 | 50 | 100 | 88.88 | 38-39 |
+| **controllers** | 40.47 | 43.75 | 40 | 41.46 | - |
+| studioController.js | 40.47 | 43.75 | 40 | 41.46 | 17,24,27-34,48,61-72,82-111 |
+| **middleware** | 96.66 | 75 | 100 | 96.66 | - |
+| errorHandler.js | 100 | 83.33 | 100 | 100 | 20 |
+| logger.js | 100 | 100 | 100 | 100 | - |
+| validation.js | 93.33 | 50 | 100 | 93.33 | 64 |
+| **models** | 56.66 | 9.09 | 57.14 | 56.66 | - |
+| Studio.js | 56.66 | 9.09 | 57.14 | 56.66 | 88,110-121,134-167 |
+| **routes/api** | 100 | 100 | 100 | 100 | - |
+| studios.js | 100 | 100 | 100 | 100 | - |
+
+## Détails des Tests Implémentés
+
+### Tests de Configuration
+- Validation de la connexion à la base de données
+- Vérification de la configuration de l'environnement
+- Procédures de configuration des tests
+
+### Tests des Contrôleurs
+- Fonctionnalité de recherche de studios
+- Validation des paramètres de requête
+- Scénarios de gestion d'erreurs
+
+### Tests des Middleware
+- Gestion des erreurs
+- Journalisation des requêtes
+- Validation des entrées
+- Vérifications d'authentification
+
+### Tests des Modèles
+- Opérations de recherche de studios
+- Validation des données
+- Gestion des relations
+
+### Tests des Routes
+- Validation des points d'accès API
+- Gestion des requêtes/réponses
+- Tests d'intégration
+
+## Zones Nécessitant des Améliorations
+
+### Zones Critiques
+1. **Contrôleurs (40.47%)**
+   - Ajouter des tests pour les cas d'erreur
+   - Augmenter la couverture des scénarios de succès
+   - Tester les cas limites
+
+2. **Modèles (56.66%)**
+   - Améliorer la couverture des branches (actuellement 9.09%)
+   - Ajouter des tests pour les requêtes complexes
+   - Tester la validation des données
