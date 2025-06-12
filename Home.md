@@ -8,7 +8,7 @@ DIERICKX Simon | Mister-DS | https://github.com/users/akbarNz/projects/1?pane=is
 WERA Benjamin | benjosephec | [US 2.2](https://github.com/users/akbarNz/projects/1?pane=issue&itemId=99504900&issue=akbarNz%7CDev-Web-2024%7C16) | [US 2.2](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-22--filtrage-avanc%C3%A9-des-studios--par-benjamin-wera) 
 VANDERMEULEN Yann | Yannvdm | [US 3.1](https://github.com/akbarNz/Dev-Web-2024/issues/33) | [US 3.1](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-31--modification-du-profil-artiste--par-yann-vandermeulen) 
 GHEYSENS Théo | thgheysens | [Lien US](https://github.com/users/akbarNz/projects/1/views/1?pane=issue&itemId=105543710&issue=akbarNz%7CDev-Web-2024%7C84) | [US 2.5](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-25--sauvegarde-de-studios-en-favorispar-th%C3%A9o-gheysens)
-NZEYIMANA Akbar | akbarNz | [US 2.1 ](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-21--recherche-de-studios-par-localisation-sur-carte-interactive--par-akbar-nzeyimana) | [Lien US]
+NZEYIMANA Akbar | akbarNz | [US 2.1 ](https://github.com/akbarNz/Dev-Web-2024/wiki/Epic-Us-Backlog#user-story-21--recherche-de-studios-par-localisation-sur-carte-interactive--par-akbar-nzeyimana) | [US 2.1 implémenée](https://github.com/akbarNz/Dev-Web-2024/issues/17)
 
 
 ## Description du projet
